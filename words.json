@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "launchDate": "2026-12-06",
   "words": [
     {
@@ -339,13 +339,13 @@
       "tags": []
     },
     {
-      "id": "sloga",
-      "word": "sloga",
+      "id": "zajednistvo",
+      "word": "zajedništvo",
       "pos": "imenica",
       "definition": "Stanje u kojem ljudi žive i djeluju složno, povezani zajedničkim vrijednostima i osjećajem pripadnosti.",
       "examples": [
-        "Božić je za mnoge blagdan sloge, kada se cijela obitelj okupi oko istog stola.",
-        "Prava sloga mjeri se spremnošću da se podijeli i ono najmanje."
+        "Božić je za mnoge blagdan zajedništva, kada se cijela obitelj okupi oko istog stola.",
+        "Pravo zajedništvo mjeri se spremnošću da se podijeli i ono najmanje."
       ],
       "tags": [
         "blagdan",
@@ -353,6 +353,4086 @@
       ],
       "verified": false,
       "pool": false
+    },
+    {
+      "id": "blagonaklon",
+      "word": "blagonaklon",
+      "pos": "pridjev",
+      "definition": "Koji pokazuje dobrohotnost i naklonost; pun razumijevanja prema drugima.",
+      "examples": [
+        "Ravnatelj je bio blagonaklon prema mladim učiteljima.",
+        "Blagonaklonim pogledom ohrabrila ga je da nastavi govoriti."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "dobrohotan",
+      "word": "dobrohotan",
+      "pos": "pridjev",
+      "definition": "Koji drugima želi dobro i postupa prema njima ljubazno.",
+      "examples": [
+        "Dobrohotan susjed uvijek je bio spreman pomoći.",
+        "Njegov dobrohotan savjet spasio nas je od pogreške."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "velikodusan",
+      "word": "velikodušan",
+      "pos": "pridjev",
+      "definition": "Koji daruje i prašta bez računanja; plemenit i darežljiv.",
+      "examples": [
+        "Velikodušan mecena financirao je cijelu obnovu crkve.",
+        "Bila je velikodušna čak i kad su je drugi iznevjerili."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nesebican",
+      "word": "nesebičan",
+      "pos": "pridjev",
+      "definition": "Koji ne misli na vlastitu korist, već na dobro drugih.",
+      "examples": [
+        "Nesebična pomoć volontera spasila je mnoge obitelji.",
+        "Majčina nesebična ljubav ne traži ništa zauzvrat."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nepodmitljiv",
+      "word": "nepodmitljiv",
+      "pos": "pridjev",
+      "definition": "Koji se ne može potkupiti; čvrst u poštenju.",
+      "examples": [
+        "Nepodmitljivi sudac odbio je svaku ponudu.",
+        "Bio je nepodmitljiv inspektor i svima uzor poštenja."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "neumoljiv",
+      "word": "neumoljiv",
+      "pos": "pridjev",
+      "definition": "Koji ne popušta pred molbama; nemilosrdno strog ili neizbježan.",
+      "examples": [
+        "Neumoljiv vjetar cijelu je noć tresao krovove.",
+        "Vrijeme je neumoljivo i ne čeka nikoga."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nepopustljiv",
+      "word": "nepopustljiv",
+      "pos": "pridjev",
+      "definition": "Koji ne mijenja svoje stajalište ni pod pritiskom.",
+      "examples": [
+        "Pregovarač je ostao nepopustljiv u ključnim točkama.",
+        "Nepopustljiv stav uprave doveo je do štrajka."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nedokuciv",
+      "word": "nedokučiv",
+      "pos": "pridjev",
+      "definition": "Koji se ne može potpuno shvatiti ni proniknuti.",
+      "examples": [
+        "Nedokučive su staze ljudske sudbine.",
+        "Zagledao se u nedokučivu dubinu noćnog neba."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nepobitan",
+      "word": "nepobitan",
+      "pos": "pridjev",
+      "definition": "Koji se ne može opovrgnuti; siguran i neosporan.",
+      "examples": [
+        "Imali su nepobitan dokaz o njegovoj nevinosti.",
+        "Nepobitna je činjenica da je zima donijela mnogo snijega."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "neosporan",
+      "word": "neosporan",
+      "pos": "pridjev",
+      "definition": "Oko čega nema spora jer je očito i općepriznato.",
+      "examples": [
+        "Njezin je talent neosporan.",
+        "Neosporna prednost grada jest njegov položaj uz more."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "neumitan",
+      "word": "neumitan",
+      "pos": "pridjev",
+      "definition": "Koji se ne može izbjeći ni zaustaviti; neizbježan.",
+      "examples": [
+        "Neumitan tijek vremena briše i najdublje tragove.",
+        "Suočio se s neumitnim posljedicama svoje odluke."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nenadmasan",
+      "word": "nenadmašan",
+      "pos": "pridjev",
+      "definition": "Koji nitko ne može nadmašiti; najbolji u svojoj vrsti.",
+      "examples": [
+        "Nenadmašan majstor klesarstva sagradio je ovaj most.",
+        "Njezina je izvedba i danas nenadmašna."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "neponovljiv",
+      "word": "neponovljiv",
+      "pos": "pridjev",
+      "definition": "Koji se ne može ponoviti; jedinstven.",
+      "examples": [
+        "Ostali su nam neponovljivi trenuci s tog putovanja.",
+        "Neponovljiva atmosfera starog grada privlači putnike."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nezasitan",
+      "word": "nezasitan",
+      "pos": "pridjev",
+      "definition": "Koji se ne može zasititi; stalno traži još.",
+      "examples": [
+        "Bio je nezasitan čitatelj i čitao je danju i noću.",
+        "Nezasitna žudnja za moći naposljetku ga je uništila."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zudan",
+      "word": "žudan",
+      "pos": "pridjev",
+      "definition": "Koji snažno želi nešto; pun žudnje.",
+      "examples": [
+        "Žudan znanja, upisao je još jedan fakultet.",
+        "Žudnim je pogledom promatrao izlog knjižare."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "svojeglav",
+      "word": "svojeglav",
+      "pos": "pridjev",
+      "definition": "Koji uvijek radi po svome i ne sluša savjete.",
+      "examples": [
+        "Svojeglavo dijete odbilo je obući kaput.",
+        "Svojeglav kakav je, nikad nije tražio pomoć."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "mrzovoljan",
+      "word": "mrzovoljan",
+      "pos": "pridjev",
+      "definition": "Koji je loše volje i nezadovoljan.",
+      "examples": [
+        "Mrzovoljan od ranog jutra, nitko mu se nije usudio približiti.",
+        "Mrzovoljno je mrmljao dok je tražio ključeve."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "prgav",
+      "word": "prgav",
+      "pos": "pridjev",
+      "definition": "Koji se lako naljuti i oštro odgovara; razdražljiv.",
+      "examples": [
+        "Prgav starac vikao je na svakoga tko mu je prišao.",
+        "Prgavost mu je s godinama sve više rasla."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "cudljiv",
+      "word": "ćudljiv",
+      "pos": "pridjev",
+      "definition": "Koji često mijenja raspoloženje bez vidljiva razloga.",
+      "examples": [
+        "Ćudljivo jesensko vrijeme smjenjivalo je sunce i kišu.",
+        "Ćudljiv šef svaki je dan bio druga osoba."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "stalozen",
+      "word": "staložen",
+      "pos": "pridjev",
+      "definition": "Koji je miran, promišljen i ne gubi kontrolu.",
+      "examples": [
+        "Staložen kakav je, odgovorio je bez imalo uzbuđenja.",
+        "U krizi je potreban staložen vođa."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "pribran",
+      "word": "pribran",
+      "pos": "pridjev",
+      "definition": "Koji u teškom trenutku zadržava prisebnost i mirnoću.",
+      "examples": [
+        "Ostala je pribrana usred opće panike.",
+        "Pribranim je glasom izvijestio o nesreći."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "odmjeren",
+      "word": "odmjeren",
+      "pos": "pridjev",
+      "definition": "Koji je suzdržan i dobro odvagnut u riječima ili postupcima.",
+      "examples": [
+        "Odmjeren govor ostavio je snažan dojam.",
+        "Odgovorio je odmjerenim tonom, bez uzbuđenja."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "promisljen",
+      "word": "promišljen",
+      "pos": "pridjev",
+      "definition": "Koji prije djelovanja dobro razmisli; oprezan i razborit.",
+      "examples": [
+        "Promišljen potez donio je tvrtki dugoročnu korist.",
+        "Bio je promišljen čovjek i nikad nije žurio."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "vedar",
+      "word": "vedar",
+      "pos": "pridjev",
+      "definition": "Koji je vedre naravi i bez briga, ili bez oblaka (o nebu).",
+      "examples": [
+        "Vedro lice odavalo je da je dobio dobre vijesti.",
+        "Nebo je bilo vedro i puno zvijezda."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "blazen",
+      "word": "blažen",
+      "pos": "pridjev",
+      "definition": "Koji je potpuno sretan i ispunjen mirom.",
+      "examples": [
+        "Blažen osmijeh nije silazio s njezina lica.",
+        "Blaženi trenuci djetinjstva ostaju u pamćenju."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "razdragan",
+      "word": "razdragan",
+      "pos": "pridjev",
+      "definition": "Koji je jako veseo i dobre volje.",
+      "examples": [
+        "Razdragana djeca trčala su po vrtu.",
+        "Bio je razdragan zbog dobre vijesti."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "rastresen",
+      "word": "rastresen",
+      "pos": "pridjev",
+      "definition": "Koji ne može usredotočiti pozornost; odsutan mislima.",
+      "examples": [
+        "Rastresen, zaboravio je ključeve u automobilu.",
+        "Rastreseni profesor često je gubio nit predavanja."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zamisljen",
+      "word": "zamišljen",
+      "pos": "pridjev",
+      "definition": "Koji je utonuo u misli; zadubljen.",
+      "examples": [
+        "Zamišljen je šetao obalom i nikoga nije primijetio.",
+        "Njezin zamišljen pogled odavao je da nešto smišlja."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "snuzden",
+      "word": "snužden",
+      "pos": "pridjev",
+      "definition": "Koji je potišten i tužan, spuštene glave.",
+      "examples": [
+        "Snužden se vratio kući nakon poraza.",
+        "Snuždena lica sjedili su u čekaonici."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "utucen",
+      "word": "utučen",
+      "pos": "pridjev",
+      "definition": "Koji je jako potišten, skršen neuspjehom.",
+      "examples": [
+        "Utučen porazom, nije htio razgovarati.",
+        "Nakon loših vijesti ostao je utučen cijeli tjedan."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "malodusan",
+      "word": "malodušan",
+      "pos": "pridjev",
+      "definition": "Koji je klonuo duhom i izgubio vjeru u uspjeh.",
+      "examples": [
+        "Nemoj biti malodušan, još nije sve izgubljeno.",
+        "Malodušnost ga je spriječila da pokuša ponovno."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "klonuti",
+      "word": "klonuti",
+      "pos": "glagol",
+      "definition": "Izgubiti snagu, hrabrost ili volju; malaksati.",
+      "examples": [
+        "Nikad ne smijemo klonuti duhom.",
+        "Nakon duge bolesti klonula je i tijelom i duhom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ojaden",
+      "word": "ojađen",
+      "pos": "pridjev",
+      "definition": "Koji je ožalošćen i pogođen teškom nevoljom.",
+      "examples": [
+        "Ojađena majka čekala je vijesti.",
+        "Ojađen gubitkom, povukao se u samoću."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "potisten",
+      "word": "potišten",
+      "pos": "pridjev",
+      "definition": "Koji je tužan i bez volje.",
+      "examples": [
+        "Potišten lošim ocjenama, nije želio izaći.",
+        "Potišteno je gledao kroz prozor."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "sjetan",
+      "word": "sjetan",
+      "pos": "pridjev",
+      "definition": "Koji je ispunjen blagom, tihom tugom.",
+      "examples": [
+        "Sjetan pogled pratio je ptice koje odlaze na jug.",
+        "Slušali su sjetnu pjesmu o starom zavičaju."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ohol",
+      "word": "ohol",
+      "pos": "pridjev",
+      "definition": "Koji se uzvisuje nad drugima i misli da je bolji.",
+      "examples": [
+        "Ohol kakav je, nikad nije priznao pogrešku.",
+        "Oholi vladar na kraju je ostao sam."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "uobrazen",
+      "word": "uobražen",
+      "pos": "pridjev",
+      "definition": "Koji precjenjuje sebe; umišljen.",
+      "examples": [
+        "Uobražen mladić smatrao je da zna više od svih.",
+        "Uobražen odgovor izazvao je smijeh u dvorani."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "skrt",
+      "word": "škrt",
+      "pos": "pridjev",
+      "definition": "Koji nerado troši i daje; tvrd do pretjerivanja.",
+      "examples": [
+        "Škrt trgovac nikad nije platio kavu.",
+        "Bio je škrt i na novcu i na riječima."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "darezljiv",
+      "word": "darežljiv",
+      "pos": "pridjev",
+      "definition": "Koji rado i obilno daruje.",
+      "examples": [
+        "Darežljiv domaćin posluživao je do kasno u noć.",
+        "Njezina darežljivost nije poznavala granice."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "gostoljubiv",
+      "word": "gostoljubiv",
+      "pos": "pridjev",
+      "definition": "Koji rado i toplo prima goste.",
+      "examples": [
+        "Gostoljubivi ljudi dočekali su nas kruhom i solju.",
+        "Gostoljubivost ovoga kraja poznata je daleko."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "susretljiv",
+      "word": "susretljiv",
+      "pos": "pridjev",
+      "definition": "Koji je uslužan i pristupačan prema drugima.",
+      "examples": [
+        "Susretljivo osoblje riješilo je problem za minutu.",
+        "Susretljiv kakav je, nikad nikoga nije odbio."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "uljudan",
+      "word": "uljudan",
+      "pos": "pridjev",
+      "definition": "Koji se ponaša pristojno i s poštovanjem.",
+      "examples": [
+        "Uljudan odgovor smirio je napetu situaciju.",
+        "Bio je uljudan čak i prema onima koji nisu bili prema njemu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "drzak",
+      "word": "drzak",
+      "pos": "pridjev",
+      "definition": "Koji se ponaša bezobzirno i bez poštovanja; smion do bezobrazluka.",
+      "examples": [
+        "Drzak odgovor šokirao je profesora.",
+        "Drzak pothvat ipak mu je donio uspjeh."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "smion",
+      "word": "smion",
+      "pos": "pridjev",
+      "definition": "Koji se usuđuje poduzeti nešto opasno ili neobično; odvažan.",
+      "examples": [
+        "Smion plan promijenio je tijek bitke.",
+        "Smionom odlukom otvorila je vlastiti atelijer."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "neustrasiv",
+      "word": "neustrašiv",
+      "pos": "pridjev",
+      "definition": "Koji se ne boji ničega.",
+      "examples": [
+        "Neustrašivi planinar popeo se na vrh po magli.",
+        "Neustrašiv kakav je, krenuo je sam u noć."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "bojazljiv",
+      "word": "bojažljiv",
+      "pos": "pridjev",
+      "definition": "Koji se lako uplaši; nesiguran i plašljiv.",
+      "examples": [
+        "Bojažljivo je kucnuo na vrata.",
+        "Bojažljivo dijete skrivalo se iza majke."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "povucen",
+      "word": "povučen",
+      "pos": "pridjev",
+      "definition": "Koji se drži po strani i ne druži se mnogo.",
+      "examples": [
+        "Povučen čovjek živio je sam na rubu sela.",
+        "Povučena narav nije ga spriječila da stvara velika djela."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "licemjeran",
+      "word": "licemjeran",
+      "pos": "pridjev",
+      "definition": "Koji pokazuje osjećaje ili stavove koje nema; neiskren.",
+      "examples": [
+        "Licemjeran političar hvalio je ono što je potajno rušio.",
+        "Licemjeran osmijeh nije prevario nikoga."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "dvolican",
+      "word": "dvoličan",
+      "pos": "pridjev",
+      "definition": "Koji pokazuje jedno lice jednima, a drugo drugima.",
+      "examples": [
+        "Dvoličan prijatelj iza leđa je govorio suprotno.",
+        "Dvoličnost ga je na kraju razotkrila."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "prijetvoran",
+      "word": "prijetvoran",
+      "pos": "pridjev",
+      "definition": "Koji se pretvara i skriva pravu narav.",
+      "examples": [
+        "Prijetvoran kakav je, laskao je svima koji su mu trebali.",
+        "Prijetvorno ljubazan, čekao je trenutak za napad."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "podmukao",
+      "word": "podmukao",
+      "pos": "pridjev",
+      "definition": "Koji tajno i zlonamjerno nastoji nauditi.",
+      "examples": [
+        "Podmukli plan izvršio je preko noći.",
+        "Podmukla bolest dugo se nije očitovala."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "lukav",
+      "word": "lukav",
+      "pos": "pridjev",
+      "definition": "Koji vješto postiže svoje, često lukavstvom.",
+      "examples": [
+        "Lukava lisica nadmudrila je lovca.",
+        "Lukav kakav je, uvijek je znao kako izaći na kraj."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "spretan",
+      "word": "spretan",
+      "pos": "pridjev",
+      "definition": "Koji vješto i brzo obavlja pokrete ili poslove.",
+      "examples": [
+        "Spretan zanatlija popravio je sat za nekoliko minuta.",
+        "Spretno je izbjegao težak razgovor."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "snalazljiv",
+      "word": "snalažljiv",
+      "pos": "pridjev",
+      "definition": "Koji se brzo snađe u svakoj situaciji.",
+      "examples": [
+        "Snalažljiv putnik našao je smještaj usred noći.",
+        "Bila je snalažljiva i u najtežim okolnostima."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "domisljat",
+      "word": "domišljat",
+      "pos": "pridjev",
+      "definition": "Koji lako smišlja nova i pametna rješenja.",
+      "examples": [
+        "Domišljat inženjer riješio je problem jednostavnim zahvatom.",
+        "Domišljata djevojčica napravila je igračku od običnih kartonskih kutija."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "dosjetljiv",
+      "word": "dosjetljiv",
+      "pos": "pridjev",
+      "definition": "Koji brzo smisli duhovit ili pametan odgovor.",
+      "examples": [
+        "Dosjetljiv govornik razbio je napetost šalom.",
+        "Dosjetljivom replikom osvojio je simpatije publike."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "mastovit",
+      "word": "maštovit",
+      "pos": "pridjev",
+      "definition": "Koji ima bogatu maštu.",
+      "examples": [
+        "Maštovito dijete osmislilo je cijeli zamišljeni grad.",
+        "Maštovit pisac stvorio je svjetove o kojima su drugi samo sanjali."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "darovit",
+      "word": "darovit",
+      "pos": "pridjev",
+      "definition": "Koji ima prirodan talent za nešto.",
+      "examples": [
+        "Darovit učenik osvojio je državno natjecanje.",
+        "Darovita pjevačica nastupala je od djetinjstva."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ustrajan",
+      "word": "ustrajan",
+      "pos": "pridjev",
+      "definition": "Koji ne odustaje; postojan u nastojanju.",
+      "examples": [
+        "Ustrajan rad donio je rezultate nakon deset godina.",
+        "Ustrajna kakva je, nije dopustila da je prvi neuspjeh slomi."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "postojan",
+      "word": "postojan",
+      "pos": "pridjev",
+      "definition": "Koji se ne mijenja i ne popušta; stalan i ustrajan.",
+      "examples": [
+        "Postojan u uvjerenjima, nije popuštao pritisku.",
+        "Postojana prijateljstva rijetka su i dragocjena."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "dosljedan",
+      "word": "dosljedan",
+      "pos": "pridjev",
+      "definition": "Koji postupa u skladu s vlastitim načelima.",
+      "examples": [
+        "Dosljedan u svemu, nikad nije mijenjao mišljenje radi koristi.",
+        "Dosljedna primjena pravila osigurava povjerenje."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "odan",
+      "word": "odan",
+      "pos": "pridjev",
+      "definition": "Koji je vjeran i privržen osobi ili načelu.",
+      "examples": [
+        "Odan prijatelj ostao je uz njega i u nevolji.",
+        "Pas je odan svome gospodaru."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "predan",
+      "word": "predan",
+      "pos": "pridjev",
+      "definition": "Koji se cijelim bićem posvećuje nečemu.",
+      "examples": [
+        "Predan učitelj radio je s djecom i vikendom.",
+        "Predanost poslu donijela mu je ugled."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "strastven",
+      "word": "strastven",
+      "pos": "pridjev",
+      "definition": "Koji nešto proživljava snažno i s velikim žarom.",
+      "examples": [
+        "Strastven kolekcionar sakupljao je stare zemljovide.",
+        "Strastvena rasprava potrajala je do zore."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zustar",
+      "word": "žustar",
+      "pos": "pridjev",
+      "definition": "Koji je pun energije i brz u kretanju ili govoru.",
+      "examples": [
+        "Žustar hod odavao je njegovu nestrpljivost.",
+        "Žustra rasprava rasplamsala se oko prijedloga."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "gorljiv",
+      "word": "gorljiv",
+      "pos": "pridjev",
+      "definition": "Koji nešto predano i žarko zagovara.",
+      "examples": [
+        "Gorljiv zagovornik čistog zraka govorio je cijelu večer.",
+        "Gorljivo se zalagala za svoje ideje."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "vatren",
+      "word": "vatren",
+      "pos": "pridjev",
+      "definition": "Koji je pun žara i strasti.",
+      "examples": [
+        "Vatren govornik zapalio je cijelu dvoranu.",
+        "Vatrena ljubav nije dugo potrajala."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "mlak",
+      "word": "mlak",
+      "pos": "pridjev",
+      "definition": "Koji nije ni vruć ni hladan; bez žara.",
+      "examples": [
+        "Mlak čaj nitko nije htio popiti.",
+        "Mlaka potpora nije mu mnogo pomogla."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "trom",
+      "word": "trom",
+      "pos": "pridjev",
+      "definition": "Koji se sporo kreće ili sporo reagira.",
+      "examples": [
+        "Trom nakon objeda, jedva se pokrenuo.",
+        "Trom odgovor koštao ga je prilike."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nezainteresiran",
+      "word": "nezainteresiran",
+      "pos": "pridjev",
+      "definition": "Koji ne pokazuje zanimanje za nešto.",
+      "examples": [
+        "Nezainteresiran učenik zurio je u zid.",
+        "Gledao ju je nezainteresiranim pogledom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "sjeta",
+      "word": "sjeta",
+      "pos": "imenica",
+      "definition": "Blaga, tiha tuga ispunjena sjećanjem na ono što je prošlo.",
+      "examples": [
+        "U njegovu glasu čula se sjeta za mladošću.",
+        "Jesen je u njoj budila neobjašnjivu sjetu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nemir",
+      "word": "nemir",
+      "pos": "imenica",
+      "definition": "Stanje uznemirenosti u kojem čovjek ne nalazi mjesta ni mira.",
+      "examples": [
+        "Nemir ga je cijelu noć držao budnim.",
+        "U zraku se osjećao nemir pred oluju."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "oholost",
+      "word": "oholost",
+      "pos": "imenica",
+      "definition": "Pretjerano visoko mišljenje o sebi uz preziranje drugih.",
+      "examples": [
+        "Oholost ga je dovela do pada.",
+        "S ohološću je odbacio svaki prijedlog."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "tastina",
+      "word": "taština",
+      "pos": "imenica",
+      "definition": "Pretjerana želja za divljenjem i isticanjem; isprazna uobraženost.",
+      "examples": [
+        "Taština ga je navela da pretjera s hvalisanjem.",
+        "Pred ogledalom je trošila sate zbog obične taštine."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zavist",
+      "word": "zavist",
+      "pos": "imenica",
+      "definition": "Neugodan osjećaj zbog tuđeg uspjeha ili posjeda.",
+      "examples": [
+        "Zavist mu je pokvarila prijateljstvo.",
+        "Nije skrivala zavist prema susjedovu vrtu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ljubomora",
+      "word": "ljubomora",
+      "pos": "imenica",
+      "definition": "Strah da će voljena osoba pripasti drugome; zavidna posesivnost.",
+      "examples": [
+        "Ljubomora ga je izjedala iznutra.",
+        "Iz ljubomore je počeo čitati njezine poruke."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "milosrde",
+      "word": "milosrđe",
+      "pos": "imenica",
+      "definition": "Samilost koja nagoni na pomoć i oprost potrebitima.",
+      "examples": [
+        "Redovnici su živjeli od milosrđa dobročinitelja.",
+        "Tražio je milosrđe od svojih sudaca."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "samilost",
+      "word": "samilost",
+      "pos": "imenica",
+      "definition": "Osjećaj sućuti prema tuđoj patnji.",
+      "examples": [
+        "Gledao je prosjaka sa samilošću.",
+        "Bez samilosti nema pravde."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "strahopostovanje",
+      "word": "strahopoštovanje",
+      "pos": "imenica",
+      "definition": "Osjećaj dubokog poštovanja pomiješanog sa strahom.",
+      "examples": [
+        "Pred veličanstvenim planinskim lancem obuzelo ga je strahopoštovanje.",
+        "S strahopoštovanjem je ušao u staru katedralu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "strepnja",
+      "word": "strepnja",
+      "pos": "imenica",
+      "definition": "Zabrinutost i strah zbog nečega što bi se moglo dogoditi.",
+      "examples": [
+        "Čekala je rezultate u strepnji.",
+        "Selom je prostrujala strepnja zbog nadolazeće oluje."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "tjeskoba",
+      "word": "tjeskoba",
+      "pos": "imenica",
+      "definition": "Neugodan osjećaj stezanja i straha, često bez jasna razloga.",
+      "examples": [
+        "Tjeskoba ga je pritiskala u praznoj sobi.",
+        "Tjeskoba pred ispit pretvorila se u mirnoću kad je sjeo."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ceznja",
+      "word": "čežnja",
+      "pos": "imenica",
+      "definition": "Snažna želja za nečim ili nekim čega nema pored nas.",
+      "examples": [
+        "Čežnja za domom nije ga napuštala.",
+        "U pjesmi se osjeća čežnja za morem."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zudnja",
+      "word": "žudnja",
+      "pos": "imenica",
+      "definition": "Snažna, gotovo neobuzdana želja.",
+      "examples": [
+        "Žudnja za znanjem vodila ga je kroz knjižnice cijeloga svijeta.",
+        "Gledao ju je s nijemom žudnjom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "blazenstvo",
+      "word": "blaženstvo",
+      "pos": "imenica",
+      "definition": "Stanje potpune sreće i unutarnjeg mira.",
+      "examples": [
+        "Osjetila je blaženstvo kad je skinula teret s ramena.",
+        "Blaženstvo ljetnog jutra bilo je potpuno."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "spokoj",
+      "word": "spokoj",
+      "pos": "imenica",
+      "definition": "Duboki, tihi mir duše.",
+      "examples": [
+        "U vrtu je pronašao potpuni spokoj.",
+        "Spokoj sela bio je neprocjenjiv nakon grada."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "samoca",
+      "word": "samoća",
+      "pos": "imenica",
+      "definition": "Stanje u kojem je netko sam, biranjem ili nuždom.",
+      "examples": [
+        "Samoću je doživljavao kao slobodu.",
+        "U samoći je napisao najbolje stranice."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "osamljenost",
+      "word": "osamljenost",
+      "pos": "imenica",
+      "definition": "Osjećaj odvojenosti od drugih ljudi.",
+      "examples": [
+        "Osamljenost starih ljudi često ostaje nezamijećena.",
+        "Osamljenost otoka bila je i blagoslov i teret."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "otudenost",
+      "word": "otuđenost",
+      "pos": "imenica",
+      "definition": "Osjećaj udaljenosti od ljudi i sredine u kojoj živi.",
+      "examples": [
+        "Otuđenost je rasla u velikom gradu.",
+        "Osjećao je otuđenost od vlastite obitelji."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "izgnanstvo",
+      "word": "izgnanstvo",
+      "pos": "imenica",
+      "definition": "Stanje onoga tko je prisilno otjeran iz domovine.",
+      "examples": [
+        "Pjesnik je godinama proveo u izgnanstvu.",
+        "Izgnanstvo je u njemu probudilo duboku čežnju za domom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zavicaj",
+      "word": "zavičaj",
+      "pos": "imenica",
+      "definition": "Kraj u kojem je netko rođen i odrastao.",
+      "examples": [
+        "Vratio se u zavičaj nakon trideset godina.",
+        "Miris zavičaja ostaje u čovjeku do kraja života."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "bastina",
+      "word": "baština",
+      "pos": "imenica",
+      "definition": "Ono što je naraštajima ostalo u nasljeđe: dobra, običaji, kultura.",
+      "examples": [
+        "Kulturna baština ovog kraja pripada svima.",
+        "Čuvamo baštinu svojih predaka."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "predaja",
+      "word": "predaja",
+      "pos": "imenica",
+      "definition": "Priča ili običaj koji se prenosi usmeno s koljena na koljeno.",
+      "examples": [
+        "Prema predaji, grad je osnovao jedan ribar.",
+        "Narodna predaja čuvala je sjećanje na davne događaje."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "obred",
+      "word": "obred",
+      "pos": "imenica",
+      "definition": "Svečan, propisan slijed radnji, osobito vjerski.",
+      "examples": [
+        "Obred je počeo u zoru.",
+        "Svadbeni obred u tom kraju traje cijeli dan."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "svetkovina",
+      "word": "svetkovina",
+      "pos": "imenica",
+      "definition": "Svečani blagdan ili proslava.",
+      "examples": [
+        "Cijelo se selo okupilo na svetkovinu zaštitnika.",
+        "Svetkovina je završila vatrometom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "sloga",
+      "word": "sloga",
+      "pos": "imenica",
+      "definition": "Slaganje i jedinstvo među ljudima.",
+      "examples": [
+        "Sloga jača, nesloga slabi.",
+        "U slozi su prešli i najteže dane."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "razdor",
+      "word": "razdor",
+      "pos": "imenica",
+      "definition": "Duboko nesuglasje koje dijeli ljude ili skupine.",
+      "examples": [
+        "Razdor među braćom podijelio je obitelj.",
+        "Nova odluka unijela je razdor u vijeće."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "razmirica",
+      "word": "razmirica",
+      "pos": "imenica",
+      "definition": "Svađa ili prepirka među onima koji bi trebali biti složni.",
+      "examples": [
+        "Razmirice među susjedima trajale su godinama.",
+        "Razmirica oko nasljedstva razdvojila ih je."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nagodba",
+      "word": "nagodba",
+      "pos": "imenica",
+      "definition": "Dogovor kojim strane popuštaju da bi završile spor.",
+      "examples": [
+        "Nagodbom su izbjegli dugi sudski proces.",
+        "Nagodba je zadovoljila obje strane."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ustrajnost",
+      "word": "ustrajnost",
+      "pos": "imenica",
+      "definition": "Svojstvo onoga tko ne odustaje usprkos teškoćama.",
+      "examples": [
+        "Ustrajnost ga je dovela do cilja.",
+        "Njezina ustrajnost bila je nepokolebljiva."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "dosljednost",
+      "word": "dosljednost",
+      "pos": "imenica",
+      "definition": "Postupanje u skladu s vlastitim načelima.",
+      "examples": [
+        "Dosljednost u radu stvara povjerenje.",
+        "Cijenili su njegovu dosljednost."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "odanost",
+      "word": "odanost",
+      "pos": "imenica",
+      "definition": "Vjernost i privrženost osobi, načelu ili zajednici.",
+      "examples": [
+        "Pas je pokazao nevjerojatnu odanost.",
+        "Odanost domovini bila mu je iznad svega."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "prepredenost",
+      "word": "prepredenost",
+      "pos": "imenica",
+      "definition": "Svojstvo onoga tko je lukav i vješt u varanju.",
+      "examples": [
+        "Prepredenost ga je dovela do vrha.",
+        "Oduvijek se divila njegovoj prepredenosti."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "darovitost",
+      "word": "darovitost",
+      "pos": "imenica",
+      "definition": "Prirodna nadarenost za neko područje.",
+      "examples": [
+        "Darovitost mladoga violinista zadivila je žiri.",
+        "Darovitost se razvija tek uz rad."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "domisljatost",
+      "word": "domišljatost",
+      "pos": "imenica",
+      "definition": "Sposobnost smišljanja novih i pametnih rješenja.",
+      "examples": [
+        "Domišljatost mu je pomogla izaći iz nevolje.",
+        "Cijenili su njezinu domišljatost u svakoj prilici."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "snalazljivost",
+      "word": "snalažljivost",
+      "pos": "imenica",
+      "definition": "Sposobnost brzog snalaženja u novim okolnostima.",
+      "examples": [
+        "Snalažljivost ga je spasila u stranom gradu.",
+        "Snalažljivost je ključna za putnike."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "mudrost",
+      "word": "mudrost",
+      "pos": "imenica",
+      "definition": "Dubinsko razumijevanje života, steknuto iskustvom i promišljanjem.",
+      "examples": [
+        "Mudrost dolazi s godinama, ali ne uvijek.",
+        "Starac je pričao s mirnom mudrošću."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "razum",
+      "word": "razum",
+      "pos": "imenica",
+      "definition": "Sposobnost mišljenja i prosuđivanja.",
+      "examples": [
+        "Razum mu je govorio da stane.",
+        "Prosvjetiteljstvo je veličalo razum."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "razmatranje",
+      "word": "razmatranje",
+      "pos": "imenica",
+      "definition": "Pažljivo i temeljito promišljanje o nečemu.",
+      "examples": [
+        "Nakon dugog razmatranja odbio je ponudu.",
+        "Prijedlog je u razmatranju."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "promisljanje",
+      "word": "promišljanje",
+      "pos": "imenica",
+      "definition": "Pažljivo razmišljanje o nečemu prije odluke.",
+      "examples": [
+        "Nakon promišljanja odlučila je ostati.",
+        "Promišljanje o prošlosti često je i bolno."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zapazanje",
+      "word": "zapažanje",
+      "pos": "imenica",
+      "definition": "Misao ili opaska nastala pažljivim promatranjem.",
+      "examples": [
+        "Njegovo zapažanje pokazalo je pravi problem.",
+        "U bilježnici je skupljao zapažanja o ljudima."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "uvid",
+      "word": "uvid",
+      "pos": "imenica",
+      "definition": "Jasno razumijevanje, ili pregled onoga što je dostupno.",
+      "examples": [
+        "Razgovor mu je dao novi uvid u situaciju.",
+        "Zatražio je uvid u dokumentaciju."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "spoznaja",
+      "word": "spoznaja",
+      "pos": "imenica",
+      "definition": "Saznanje do kojeg se došlo razmišljanjem ili iskustvom.",
+      "examples": [
+        "Gorka spoznaja stigla je prekasno.",
+        "Spoznaja o vlastitoj slabosti prvi je korak do promjene."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "savjest",
+      "word": "savjest",
+      "pos": "imenica",
+      "definition": "Unutarnji osjećaj za dobro i zlo koji nas upozorava na naše postupke.",
+      "examples": [
+        "Savjest ga nije dala mira.",
+        "Mirne je savjesti spavao."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "dvojba",
+      "word": "dvojba",
+      "pos": "imenica",
+      "definition": "Stanje neodlučnosti između dviju mogućnosti.",
+      "examples": [
+        "Dvojba ga je mučila cijeli tjedan.",
+        "Bez dvojbe, to je bila najbolja odluka."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "kolebanje",
+      "word": "kolebanje",
+      "pos": "imenica",
+      "definition": "Neodlučno mijenjanje stava ili odluke.",
+      "examples": [
+        "Nakon dugog kolebanja prihvatila je posao.",
+        "Kolebanje ga je koštalo prilike."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "odlucnost",
+      "word": "odlučnost",
+      "pos": "imenica",
+      "definition": "Svojstvo onoga tko brzo i čvrsto odlučuje i djeluje.",
+      "examples": [
+        "Odlučnost ga je izdvajala u kriznim trenucima.",
+        "Pokazala je odlučnost kad je trebalo."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "volja",
+      "word": "volja",
+      "pos": "imenica",
+      "definition": "Sposobnost da se svjesno odluči i ustraje u djelovanju.",
+      "examples": [
+        "Čeličnom voljom svladao je umor.",
+        "Njegova je volja bila jača od straha."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nagon",
+      "word": "nagon",
+      "pos": "imenica",
+      "definition": "Urođen, neproračunat poriv koji pokreće ponašanje.",
+      "examples": [
+        "Nagon za preživljavanjem bio je jači od straha.",
+        "Slijedila je nagon i krenula nepoznatom stazom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "poriv",
+      "word": "poriv",
+      "pos": "imenica",
+      "definition": "Iznenadna snažna želja da se nešto učini.",
+      "examples": [
+        "Obuzeo ga je poriv da sve ostavi i ode.",
+        "Svladao je poriv da odgovori u ljutnji."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "teznja",
+      "word": "težnja",
+      "pos": "imenica",
+      "definition": "Snažna želja za ostvarenjem nekog cilja.",
+      "examples": [
+        "Težnja za slobodom pokretala je narode.",
+        "Njegova težnja za savršenstvom bila je opsesivna."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "stremljenje",
+      "word": "stremljenje",
+      "pos": "imenica",
+      "definition": "Neprekidno nastojanje prema višem cilju.",
+      "examples": [
+        "Stremljenje prema znanju vodilo ga je cijeli život.",
+        "Njihova su stremljenja bila uzvišena."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "castoljublje",
+      "word": "častoljublje",
+      "pos": "imenica",
+      "definition": "Jaka želja za čašću, slavom ili visokim položajem.",
+      "examples": [
+        "Častoljublje ga je gonilo prema vrhu.",
+        "Častoljublje je u njemu istisnulo sve ostalo."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ponos",
+      "word": "ponos",
+      "pos": "imenica",
+      "definition": "Osjećaj zadovoljstva zbog vlastite vrijednosti ili vrijednosti bliskih.",
+      "examples": [
+        "Gledala ga je s ponosom.",
+        "Povrijeđen ponos nije mu dopustio da se ispriča."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "dostojanstvo",
+      "word": "dostojanstvo",
+      "pos": "imenica",
+      "definition": "Osjećaj vlastite vrijednosti i njegovo poštivanje u ponašanju.",
+      "examples": [
+        "Izišao je iz sobe s dostojanstvom.",
+        "Svakom čovjeku pripada dostojanstvo."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ugled",
+      "word": "ugled",
+      "pos": "imenica",
+      "definition": "Dobro mišljenje koje drugi imaju o nekome.",
+      "examples": [
+        "Ugled mu je godinama rastao.",
+        "Jedna pogreška narušila mu je ugled."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "sramota",
+      "word": "sramota",
+      "pos": "imenica",
+      "definition": "Osjećaj poniženja zbog vlastitog ili tuđeg postupka; ono što izaziva takav osjećaj.",
+      "examples": [
+        "Nikad nije prebolio sramotu tog poraza.",
+        "Bila je to sramota za cijeli grad."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "stid",
+      "word": "stid",
+      "pos": "imenica",
+      "definition": "Neugodan osjećaj zbog vlastita postupka ili izlaganja pred drugima.",
+      "examples": [
+        "Pocrvenjela je od stida.",
+        "Stid mu nije dopuštao da odgovori."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "krivnja",
+      "word": "krivnja",
+      "pos": "imenica",
+      "definition": "Osjećaj ili činjenica da je netko skrivio nešto loše.",
+      "examples": [
+        "Teret krivnje nosio je godinama.",
+        "Nitko nije mogao dokazati njegovu krivnju."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "pokajanje",
+      "word": "pokajanje",
+      "pos": "imenica",
+      "definition": "Iskreno žaljenje zbog počinjenog nedjela.",
+      "examples": [
+        "Pokajanje je došlo prekasno.",
+        "Iz iskrenog pokajanja zatražio je oprost."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "oprost",
+      "word": "oprost",
+      "pos": "imenica",
+      "definition": "Odricanje od ljutnje i osvete prema onome tko je pogriješio.",
+      "examples": [
+        "Zatražio je oprost od svih koje je povrijedio.",
+        "Oprost je teži od osvete."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "pomirenje",
+      "word": "pomirenje",
+      "pos": "imenica",
+      "definition": "Okončanje sukoba i uspostava dobrih odnosa.",
+      "examples": [
+        "Nakon godina šutnje stiglo je pomirenje.",
+        "Pomirenje među narodima traži strpljenja."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ocaj",
+      "word": "očaj",
+      "pos": "imenica",
+      "definition": "Stanje potpunog gubitka nade.",
+      "examples": [
+        "U očaju je napustio grad.",
+        "Očaj ju je preplavio kad su zatvorili vrata."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "utjeha",
+      "word": "utjeha",
+      "pos": "imenica",
+      "definition": "Ono što olakšava bol ili tugu.",
+      "examples": [
+        "Glazba mu je bila utjeha.",
+        "Našla je utjehu u prirodi."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "utociste",
+      "word": "utočište",
+      "pos": "imenica",
+      "definition": "Sigurno mjesto na kojem se netko skriva ili nalazi zaštitu.",
+      "examples": [
+        "Planinska kuća bila im je utočište od oluje.",
+        "Knjižnica mu je bila utočište od svijeta."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "pribjeziste",
+      "word": "pribježište",
+      "pos": "imenica",
+      "definition": "Mjesto kamo se netko sklanja pred opasnošću.",
+      "examples": [
+        "Samostan je bio pribježište za izbjeglice.",
+        "Pribježište od vrućine pronašli su u hladu starih maslina."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "tegoba",
+      "word": "tegoba",
+      "pos": "imenica",
+      "definition": "Teškoća, muka ili nevolja koja opterećuje.",
+      "examples": [
+        "Podnosio je tegobe starosti bez prigovora.",
+        "Tegobe puta bile su zaboravljene čim su stigli."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "patnja",
+      "word": "patnja",
+      "pos": "imenica",
+      "definition": "Dugotrajna fizička ili duševna bol.",
+      "examples": [
+        "Njegova patnja ganula je sve prisutne.",
+        "Patnja ga je oplemenila."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "trpljenje",
+      "word": "trpljenje",
+      "pos": "imenica",
+      "definition": "Podnošenje boli ili nevolje bez otpora.",
+      "examples": [
+        "Trpljenje mu je postalo način života.",
+        "Svako trpljenje ima svoju granicu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "strpljenje",
+      "word": "strpljenje",
+      "pos": "imenica",
+      "definition": "Sposobnost mirnog čekanja i podnošenja neugode bez ljutnje.",
+      "examples": [
+        "Strpljenje se na kraju isplatilo.",
+        "Za učenje jezika treba strpljenja."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "obilje",
+      "word": "obilje",
+      "pos": "imenica",
+      "definition": "Velika količina nečega; bogatstvo.",
+      "examples": [
+        "U jesen zemlja daruje obilje voća.",
+        "U obilju su živjeli, ali ne i sretno."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "oskudica",
+      "word": "oskudica",
+      "pos": "imenica",
+      "definition": "Nedostatak onog što je potrebno; siromaštvo.",
+      "examples": [
+        "Obitelj je živjela u oskudici.",
+        "Oskudica ga je naučila štedljivosti."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "bijeda",
+      "word": "bijeda",
+      "pos": "imenica",
+      "definition": "Krajnje siromaštvo i nevolja.",
+      "examples": [
+        "Bijeda ih je zadesila nakon požara.",
+        "Iz bijede se izvukao vlastitim radom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "raskos",
+      "word": "raskoš",
+      "pos": "imenica",
+      "definition": "Veliki sjaj i bogatstvo u uređenju ili načinu života.",
+      "examples": [
+        "Dvorana je blještala raskoši.",
+        "Ljetna raskoš cvijeća ispunila je vrt."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "rasipnost",
+      "word": "rasipnost",
+      "pos": "imenica",
+      "definition": "Nerazumno i prekomjerno trošenje.",
+      "examples": [
+        "Rasipnost ga je dovela do dugova.",
+        "Rasipnost je suprotna razboritosti."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "stedljivost",
+      "word": "štedljivost",
+      "pos": "imenica",
+      "definition": "Razumno i umjereno trošenje.",
+      "examples": [
+        "Štedljivost mu je omogućila mirnu starost.",
+        "Štedljivost nije isto što i škrtost."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "umjerenost",
+      "word": "umjerenost",
+      "pos": "imenica",
+      "definition": "Svojstvo onoga tko se drži mjere i ne pretjeruje.",
+      "examples": [
+        "Umjerenost u jelu i piću čuva zdravlje.",
+        "Cijenio je umjerenost u svemu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "suzdrzanost",
+      "word": "suzdržanost",
+      "pos": "imenica",
+      "definition": "Svojstvo onoga tko ne iskazuje osjećaje otvoreno.",
+      "examples": [
+        "Njegova suzdržanost odavala je dubinu.",
+        "Zbog suzdržanosti ga ljudi nisu razumjeli."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "strogost",
+      "word": "strogost",
+      "pos": "imenica",
+      "definition": "Svojstvo onoga tko traži strogo pridržavanje pravila.",
+      "examples": [
+        "Strogost učitelja bila je poznata u školi.",
+        "Strogost bez pravednosti postaje tiranija."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "blagost",
+      "word": "blagost",
+      "pos": "imenica",
+      "definition": "Svojstvo onoga tko je mekan, nježan i bez grubosti.",
+      "examples": [
+        "Govorio je s blagošću koja je smirivala.",
+        "Zimu je zamijenila blagost proljeća."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "njeznost",
+      "word": "nježnost",
+      "pos": "imenica",
+      "definition": "Osjećaj ili ponašanje puno pažnje, mekoće i brižnosti.",
+      "examples": [
+        "Nježnost njezinih riječi umirila ga je.",
+        "Majčina nježnost grijala ga je u hladnim danima."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "okrutnost",
+      "word": "okrutnost",
+      "pos": "imenica",
+      "definition": "Svojstvo onoga tko uživa u tuđoj patnji ili je ravnodušan prema njoj.",
+      "examples": [
+        "Okrutnost rata pogodila je nedužne.",
+        "Njegova okrutnost zgrozila je sve prisutne."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "surovost",
+      "word": "surovost",
+      "pos": "imenica",
+      "definition": "Grubost i nemilosrdnost.",
+      "examples": [
+        "Surovost zime pogodila je cijeli kraj.",
+        "Njegova je surovost odbijala ljude."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "prkositi",
+      "word": "prkositi",
+      "pos": "glagol",
+      "definition": "Otvoreno se suprotstavljati nekome ili nečemu, ne popuštajući.",
+      "examples": [
+        "Mladić je prkosio očevu zabranjivanju i otišao na put.",
+        "Cijeli život prkosila je pravilima koja nisu imala smisla."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "jadikovati",
+      "word": "jadikovati",
+      "pos": "glagol",
+      "definition": "Glasno se tužiti i naricati zbog nevolje.",
+      "examples": [
+        "Cijelu je večer jadikovao nad svojom sudbinom.",
+        "Nema smisla jadikovati kad se može djelovati."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "tugovati",
+      "word": "tugovati",
+      "pos": "glagol",
+      "definition": "Osjećati i iskazivati tugu.",
+      "examples": [
+        "Selo je tugovalo za poginulima.",
+        "Dugo je tugovao za izgubljenim prijateljem."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zalovati",
+      "word": "žalovati",
+      "pos": "glagol",
+      "definition": "Iskazivati žalost za umrlim ili izgubljenim.",
+      "examples": [
+        "Obitelj je žalovala godinu dana.",
+        "Žalovao je za godinama koje je potrošio uzalud."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "oplakivati",
+      "word": "oplakivati",
+      "pos": "glagol",
+      "definition": "Plačući ili tugujući žaliti za nekim ili nečim.",
+      "examples": [
+        "Žene su oplakivale poginule ribare.",
+        "Oplakivao je izgubljene prilike."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "naricati",
+      "word": "naricati",
+      "pos": "glagol",
+      "definition": "Glasno plakati i tužiti se, osobito za umrlim.",
+      "examples": [
+        "Žene su naricale nad lijesom.",
+        "Prestani naricati i prihvati stvarnost."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zudjeti",
+      "word": "žudjeti",
+      "pos": "glagol",
+      "definition": "Snažno željeti nešto što nemamo.",
+      "examples": [
+        "Žudio je za slobodom.",
+        "Žudjela je za mirom nakon burnog razdoblja."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "uzdisati",
+      "word": "uzdisati",
+      "pos": "glagol",
+      "definition": "Duboko izdisati zbog tuge, čežnje ili olakšanja.",
+      "examples": [
+        "Uzdisala je za dalekim zavičajem.",
+        "Čitav je dan uzdisao nad nesretnom ljubavlju."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zaokupiti",
+      "word": "zaokupiti",
+      "pos": "glagol",
+      "definition": "Potpuno privući pozornost ili misli.",
+      "examples": [
+        "Nova ideja potpuno ga je zaokupila.",
+        "Zaokupljena poslom, zaboravila je na ručak."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "obuzeti",
+      "word": "obuzeti",
+      "pos": "glagol",
+      "definition": "Potpuno zahvatiti, ispuniti (osjećajem ili mišlju).",
+      "examples": [
+        "Strah ga je obuzeo čim je ušao u mrak.",
+        "Obuzela ga je neobjašnjiva radost."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "opciniti",
+      "word": "opčiniti",
+      "pos": "glagol",
+      "definition": "Oduševiti, očarati tako da se ne može odvojiti.",
+      "examples": [
+        "Glazba ga je potpuno opčinila.",
+        "Opčinjena pogledom na more, ostala je bez riječi."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "mamiti",
+      "word": "mamiti",
+      "pos": "glagol",
+      "definition": "Privlačiti obećanjem ili ugodnim mirisom; zavoditi.",
+      "examples": [
+        "Miris kruha mamio je prolaznike.",
+        "Mamilo ga je obećanje brzog bogaćenja."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zavoditi",
+      "word": "zavoditi",
+      "pos": "glagol",
+      "definition": "Navoditi nekoga da pođe krivim putem ili da se nečemu preda.",
+      "examples": [
+        "Zavodio ih je lijepim riječima.",
+        "Ne dopusti da te zavode površni sjaj i obećanja."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "obmanuti",
+      "word": "obmanuti",
+      "pos": "glagol",
+      "definition": "Namjerno navesti nekoga na pogrešno uvjerenje.",
+      "examples": [
+        "Obmanuo ih je lažnim dokumentima.",
+        "Nitko ga više neće moći obmanuti."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "preuvelicavati",
+      "word": "preuveličavati",
+      "pos": "glagol",
+      "definition": "Prikazivati nešto većim ili važnijim nego što jest.",
+      "examples": [
+        "Rado je preuveličavao svoje zasluge.",
+        "Ne preuveličavajmo problem, rješiv je."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ublaziti",
+      "word": "ublažiti",
+      "pos": "glagol",
+      "definition": "Učiniti nešto blažim, manje teškim ili oštrim.",
+      "examples": [
+        "Lijek je ublažio bol.",
+        "Ublažio je ton kad je vidio da je pretjerao."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "rasplamsati",
+      "word": "rasplamsati",
+      "pos": "glagol",
+      "definition": "Razbuktati, pojačati vatru ili osjećaj.",
+      "examples": [
+        "Vjetar je rasplamsao požar.",
+        "Njegova je izjava rasplamsala raspravu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "raspirivati",
+      "word": "raspirivati",
+      "pos": "glagol",
+      "definition": "Pojačavati vatru ili osjećaje, osobito neprijateljstvo.",
+      "examples": [
+        "Raspirivao je mržnju među susjedima.",
+        "Vjetar je raspirivao plamen."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "tinjati",
+      "word": "tinjati",
+      "pos": "glagol",
+      "definition": "Gorjeti polako, bez plamena; postojati skriveno.",
+      "examples": [
+        "Žar je tinjao ispod pepela.",
+        "Među njima je dugo tinjala stara zavada."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "jenjavati",
+      "word": "jenjavati",
+      "pos": "glagol",
+      "definition": "Postupno slabjeti i smirivati se.",
+      "examples": [
+        "Oluja je polako jenjavala.",
+        "Njegov je žar s godinama jenjavao."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zamirati",
+      "word": "zamirati",
+      "pos": "glagol",
+      "definition": "Postupno gubiti život, zvuk ili snagu.",
+      "examples": [
+        "Glasovi su zamirali u daljini.",
+        "U zimi je život u selu zamirao."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "iscezavati",
+      "word": "iščezavati",
+      "pos": "glagol",
+      "definition": "Postupno nestajati iz vidokruga ili postojanja.",
+      "examples": [
+        "Brod je iščezavao u magli.",
+        "Stari zanati polako iščezavaju."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "sazrijevati",
+      "word": "sazrijevati",
+      "pos": "glagol",
+      "definition": "Postajati zreo, razvijati se do punog stupnja.",
+      "examples": [
+        "Grožđe sazrijeva na jesenjem suncu.",
+        "Kroz teška iskustva sazrijevao je i duhom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "treperiti",
+      "word": "treperiti",
+      "pos": "glagol",
+      "definition": "Brzo i slabo se titrati, osobito o svjetlu ili glasu.",
+      "examples": [
+        "Plamen svijeće treperio je na propuhu.",
+        "Glas joj je treperio od uzbuđenja."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "titrati",
+      "word": "titrati",
+      "pos": "glagol",
+      "definition": "Lagano i brzo se pomicati, treptati u svjetlu.",
+      "examples": [
+        "Zrak je titrao od vrućine.",
+        "Svjetla grada titrala su na vodi."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "blistati",
+      "word": "blistati",
+      "pos": "glagol",
+      "definition": "Jako sjati i odbljeskivati svjetlo.",
+      "examples": [
+        "Zvijezde su blistale na vedrom nebu.",
+        "Blistala je od sreće."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "svjetlucati",
+      "word": "svjetlucati",
+      "pos": "glagol",
+      "definition": "Slabo i kratko sjati, treperiti svjetlošću.",
+      "examples": [
+        "More je svjetlucalo na suncu.",
+        "Rosa je svjetlucala na travi."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "bljeskati",
+      "word": "bljeskati",
+      "pos": "glagol",
+      "definition": "Naglo i kratko svjetlucati.",
+      "examples": [
+        "Munje su bljeskale nad brdima.",
+        "Fotoaparati su bljeskali pred ulazom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "promisljati",
+      "word": "promišljati",
+      "pos": "glagol",
+      "definition": "Pažljivo razmišljati o nečemu, vagati.",
+      "examples": [
+        "Dugo je promišljao o ponudi.",
+        "Promišljala je svaki korak."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "razmatrati",
+      "word": "razmatrati",
+      "pos": "glagol",
+      "definition": "Pažljivo proučavati i promišljati o nečemu.",
+      "examples": [
+        "Povjerenstvo razmatra sve prijedloge.",
+        "Razmatrao je mogućnosti prije odluke."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "tumaciti",
+      "word": "tumačiti",
+      "pos": "glagol",
+      "definition": "Objašnjavati značenje nečega.",
+      "examples": [
+        "Stručnjak je tumačio drevni tekst.",
+        "Svatko tumači njegovu šutnju na svoj način."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "naslucivati",
+      "word": "naslućivati",
+      "pos": "glagol",
+      "definition": "Osjećati da će se nešto dogoditi bez čvrstih dokaza.",
+      "examples": [
+        "Naslućivala je da joj nešto zatajuju.",
+        "Tek je naslućivao koliko je situacija ozbiljna."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "slutiti",
+      "word": "slutiti",
+      "pos": "glagol",
+      "definition": "Predosjećati što će se dogoditi.",
+      "examples": [
+        "Slutio je nevolju čim je čuo korake.",
+        "Nitko nije slutio što dolazi."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "predosjecati",
+      "word": "predosjećati",
+      "pos": "glagol",
+      "definition": "Osjećati unaprijed da će se nešto dogoditi.",
+      "examples": [
+        "Predosjećala je da će se vratiti.",
+        "Predosjećao je kraj već mjesecima."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "predvidjeti",
+      "word": "predvidjeti",
+      "pos": "glagol",
+      "definition": "Unaprijed zaključiti što će se dogoditi.",
+      "examples": [
+        "Nitko nije predvidio takav ishod.",
+        "Stručnjaci su predvidjeli kišnu zimu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nazrijeti",
+      "word": "nazrijeti",
+      "pos": "glagol",
+      "definition": "Kratko ili nejasno ugledati, ili slutiti.",
+      "examples": [
+        "Nazrijeli smo svjetlo u daljini.",
+        "Tek je tada nazreo rješenje problema."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "uociti",
+      "word": "uočiti",
+      "pos": "glagol",
+      "definition": "Primijetiti nešto pažljivim promatranjem.",
+      "examples": [
+        "Uočio je grešku na prvi pogled.",
+        "Nitko nije uočio razliku."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zamijetiti",
+      "word": "zamijetiti",
+      "pos": "glagol",
+      "definition": "Opaziti, primijetiti.",
+      "examples": [
+        "Zamijetila je promjenu u njegovu glasu.",
+        "Nitko ga nije zamijetio u gužvi."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "poimati",
+      "word": "poimati",
+      "pos": "glagol",
+      "definition": "Shvaćati, razumjeti umom.",
+      "examples": [
+        "Teško je poimati ovu veličinu.",
+        "Poimao je život kao dar."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "dokuciti",
+      "word": "dokučiti",
+      "pos": "glagol",
+      "definition": "Doći do razumijevanja nečega teškog ili skrivenog.",
+      "examples": [
+        "Nitko nije mogao dokučiti njegove namjere.",
+        "Tek je kasnije dokučila pravi smisao poruke."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "odgonetnuti",
+      "word": "odgonetnuti",
+      "pos": "glagol",
+      "definition": "Pronaći rješenje zagonetke ili neke nejasnoće.",
+      "examples": [
+        "Odgonetnuo je šifru nakon tri dana.",
+        "Nitko nije mogao odgonetnuti njegove misli."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "razrijesiti",
+      "word": "razriješiti",
+      "pos": "glagol",
+      "definition": "Riješiti zamršen problem ili spor.",
+      "examples": [
+        "Uspjeli su razriješiti dugogodišnji spor.",
+        "Razriješio je zagonetku koju nitko prije nije mogao."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "razjasniti",
+      "word": "razjasniti",
+      "pos": "glagol",
+      "definition": "Učiniti jasnim ono što je bilo nejasno.",
+      "examples": [
+        "Razjasnio je nesporazum.",
+        "Razjasnimo stvari prije nego što nastavimo."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "rasvijetliti",
+      "word": "rasvijetliti",
+      "pos": "glagol",
+      "definition": "Dovesti do jasnoće, objasniti okolnosti nečega.",
+      "examples": [
+        "Istraga je rasvijetlila okolnosti događaja.",
+        "Rasvijetlio je slučaj koji dugo nije imao odgovora."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "istaknuti",
+      "word": "istaknuti",
+      "pos": "glagol",
+      "definition": "Posebno naglasiti ili učiniti vidljivim.",
+      "examples": [
+        "Istaknuo je važnost suradnje.",
+        "Boja je istaknula crte njezina lica."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nagovijestiti",
+      "word": "nagovijestiti",
+      "pos": "glagol",
+      "definition": "Neizravno obznaniti nešto što će se dogoditi.",
+      "examples": [
+        "Nagovijestio je skoru promjenu.",
+        "Tmurno nebo nagovijestilo je oluju."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ocrtavati",
+      "word": "ocrtavati",
+      "pos": "glagol",
+      "definition": "Naznačivati obrise nečega ili prikazivati bitno.",
+      "examples": [
+        "Planine su se ocrtavale na horizontu.",
+        "Roman ocrtava duh vremena."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "docarati",
+      "word": "dočarati",
+      "pos": "glagol",
+      "definition": "Živo prikazati tako da netko osjeti ili zamisli.",
+      "examples": [
+        "Pjesnik je dočarao mir ljetne večeri.",
+        "Njegove riječi dočarale su cijelu sliku."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "prizivati",
+      "word": "prizivati",
+      "pos": "glagol",
+      "definition": "Zazivati, dozivati, pozivati nekoga ili nešto.",
+      "examples": [
+        "Prizivao je uspomene iz djetinjstva.",
+        "Prizivali su kišu nakon duge suše."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zaklinjati",
+      "word": "zaklinjati",
+      "pos": "glagol",
+      "definition": "Svečano se obvezati ili preklinjati.",
+      "examples": [
+        "Zaklinjao se da će se vratiti.",
+        "Zaklinjala ga je da ostane."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "preklinjati",
+      "word": "preklinjati",
+      "pos": "glagol",
+      "definition": "Usrdno moliti, tražiti nešto s velikom molbom.",
+      "examples": [
+        "Preklinjao ju je za oprost.",
+        "Majka je preklinjala da ga puste."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "poricati",
+      "word": "poricati",
+      "pos": "glagol",
+      "definition": "Tvrditi da nešto ne postoji ili nije istinito.",
+      "examples": [
+        "Poricao je svaku krivnju.",
+        "Činjenice se ne mogu poricati."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "opovrgnuti",
+      "word": "opovrgnuti",
+      "pos": "glagol",
+      "definition": "Dokazati da nešto nije istina.",
+      "examples": [
+        "Dokazi su opovrgnuli njegovu tvrdnju.",
+        "Nitko nije mogao opovrgnuti ovaj argument."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "osporavati",
+      "word": "osporavati",
+      "pos": "glagol",
+      "definition": "Dovoditi u pitanje, ne priznavati.",
+      "examples": [
+        "Osporavao je valjanost odluke.",
+        "Nitko ne osporava njezinu stručnost."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "razotkriti",
+      "word": "razotkriti",
+      "pos": "glagol",
+      "definition": "Otkriti ono što je bilo skriveno ili prikriveno.",
+      "examples": [
+        "Novinar je razotkrio prijevaru.",
+        "Razotkrio je svoje namjere."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "prikrivati",
+      "word": "prikrivati",
+      "pos": "glagol",
+      "definition": "Skrivati ono što se ne želi pokazati ili priznati.",
+      "examples": [
+        "Prikrivao je pravu bol iza osmijeha.",
+        "Prikrivala je pogrešku."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zataskati",
+      "word": "zataškati",
+      "pos": "glagol",
+      "definition": "Namjerno prikriti neprijatnu činjenicu ili događaj.",
+      "examples": [
+        "Pokušali su zataškati aferu.",
+        "Zataškavanje istine dugoročno šteti."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zatajiti",
+      "word": "zatajiti",
+      "pos": "glagol",
+      "definition": "Namjerno prešutjeti ili ne priznati nešto.",
+      "examples": [
+        "Zatajio je važnu činjenicu.",
+        "Zatajila je prijatelju pravu istinu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "usutkati",
+      "word": "ušutkati",
+      "pos": "glagol",
+      "definition": "Natjerati nekoga da ušuti.",
+      "examples": [
+        "Pokušali su ga ušutkati prijetnjama.",
+        "Ušutkali su kritičare."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "presutjeti",
+      "word": "prešutjeti",
+      "pos": "glagol",
+      "definition": "Ne reći nešto što bi trebalo biti rečeno.",
+      "examples": [
+        "Prešutio je istinu radi mira.",
+        "Neke se uvrede ne mogu prešutjeti."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ogovarati",
+      "word": "ogovarati",
+      "pos": "glagol",
+      "definition": "Govoriti o nekome loše u njegovoj odsutnosti.",
+      "examples": [
+        "Susjede su ga ogovarale.",
+        "Nitko ne voli kad ga ogovaraju."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "klevetati",
+      "word": "klevetati",
+      "pos": "glagol",
+      "definition": "Iznositi o nekome neistinite tvrdnje kako bi mu se naštetilo.",
+      "examples": [
+        "Klevetali su ga u novinama.",
+        "Klevetanje je teško nedjelo."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "kuditi",
+      "word": "kuditi",
+      "pos": "glagol",
+      "definition": "Izražavati negodovanje; osuđivati.",
+      "examples": [
+        "Kritičari su kudili predstavu.",
+        "Kuditi je lako, graditi je teško."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "velicati",
+      "word": "veličati",
+      "pos": "glagol",
+      "definition": "Slaviti, hvaliti na uzvišen način.",
+      "examples": [
+        "Pjesnik je veličao junake.",
+        "Veličali su pobjedu svojih predaka."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "uzdizati",
+      "word": "uzdizati",
+      "pos": "glagol",
+      "definition": "Podizati više, isticati kao uzor.",
+      "examples": [
+        "Uzdizali su ga kao uzor građanske hrabrosti.",
+        "Planine su se uzdizale nad dolinom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "poniziti",
+      "word": "poniziti",
+      "pos": "glagol",
+      "definition": "Narušiti nečije dostojanstvo, učiniti da se osjeća manje vrijednim.",
+      "examples": [
+        "Poniženje ga je boljelo godinama.",
+        "Nitko nema pravo poniziti drugoga."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "obeshrabriti",
+      "word": "obeshrabriti",
+      "pos": "glagol",
+      "definition": "Oduzeti nekome hrabrost ili volju.",
+      "examples": [
+        "Neuspjeh ga je obeshrabrio.",
+        "Nemoj dopustiti da te kritike obeshrabre."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ohrabriti",
+      "word": "ohrabriti",
+      "pos": "glagol",
+      "definition": "Dati nekome hrabrost i vjeru u sebe.",
+      "examples": [
+        "Učiteljeve su ga riječi ohrabrile.",
+        "Ohrabrena podrškom, odlučila je pokušati."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "bodriti",
+      "word": "bodriti",
+      "pos": "glagol",
+      "definition": "Poticati, hrabriti riječima ili ponašanjem.",
+      "examples": [
+        "Navijači su bodrili momčad cijelu utakmicu.",
+        "Bodrila ga je pred važan nastup."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "poticati",
+      "word": "poticati",
+      "pos": "glagol",
+      "definition": "Navoditi na djelovanje, ohrabrivati.",
+      "examples": [
+        "Mentor ga je poticao na samostalan rad.",
+        "Poticati djecu na čitanje najbolje je ulaganje."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zanositi",
+      "word": "zanositi",
+      "pos": "glagol",
+      "definition": "Oduševljavati, privlačiti; ili strastveno se predavati nečemu.",
+      "examples": [
+        "Zanosila ga je ideja o putovanju.",
+        "Zanesen ljepotom krajolika, zastao je."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ocarati",
+      "word": "očarati",
+      "pos": "glagol",
+      "definition": "Snažno oduševiti, zaokupiti ljepotom ili šarmom.",
+      "examples": [
+        "Pogled na grad očarao ih je.",
+        "Očarala ga je svojim glasom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zadiviti",
+      "word": "zadiviti",
+      "pos": "glagol",
+      "definition": "Izazvati snažno divljenje.",
+      "examples": [
+        "Zadivila je žiri izvedbom.",
+        "Zadivljen, nije mogao izgovoriti ni riječi."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zbuniti",
+      "word": "zbuniti",
+      "pos": "glagol",
+      "definition": "Izazvati smetenost, onemogućiti jasno razmišljanje.",
+      "examples": [
+        "Neočekivano pitanje potpuno ga je zbunilo.",
+        "Zbunjen, nije znao što odgovoriti."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "pomutiti",
+      "word": "pomutiti",
+      "pos": "glagol",
+      "definition": "Učiniti nejasnim ili narušiti mir.",
+      "examples": [
+        "Strah mu je pomutio razum.",
+        "Pomutio je tihu atmosferu svojim dolaskom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zamraciti",
+      "word": "zamračiti",
+      "pos": "glagol",
+      "definition": "Učiniti mračnim ili otežati vidljivost.",
+      "examples": [
+        "Oblaci su zamračili nebo.",
+        "Žalost mu je zamračila lice."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "razvedriti",
+      "word": "razvedriti",
+      "pos": "glagol",
+      "definition": "Učiniti vedrijim, raspoloženijim ili vedrim (o vremenu).",
+      "examples": [
+        "Njezin ga je smijeh razvedrio.",
+        "Nebo se razvedrilo oko podne."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "oraspoloziti",
+      "word": "oraspoložiti",
+      "pos": "glagol",
+      "definition": "Dovesti nekoga u dobro raspoloženje.",
+      "examples": [
+        "Šala ga je oraspoložila.",
+        "Oraspoložilo ju je sunce nakon duge kiše."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "rastuziti",
+      "word": "rastužiti",
+      "pos": "glagol",
+      "definition": "Izazvati tugu kod nekoga.",
+      "examples": [
+        "Vijest nas je sve rastužila.",
+        "Rastužila ga je pjesma o domu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ozalostiti",
+      "word": "ožalostiti",
+      "pos": "glagol",
+      "definition": "Prouzročiti žalost ili bol.",
+      "examples": [
+        "Njegov je odlazak ožalostio sve.",
+        "Ožalošćena vijesti, zaplakala je."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "razljutiti",
+      "word": "razljutiti",
+      "pos": "glagol",
+      "definition": "Izazvati ljutnju kod nekoga.",
+      "examples": [
+        "Nepravda ga je razljutila.",
+        "Razljućen, napustio je sobu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "razgnjeviti",
+      "word": "razgnjeviti",
+      "pos": "glagol",
+      "definition": "Naljutiti do bijesa.",
+      "examples": [
+        "Razgnjevila ga je drskost.",
+        "Razgnjevljen, udario je šakom o stol."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "smiriti",
+      "word": "smiriti",
+      "pos": "glagol",
+      "definition": "Učiniti nekoga ili nešto mirnim.",
+      "examples": [
+        "Smirila je uplakano dijete.",
+        "Glazba ga je smirila."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "umiriti",
+      "word": "umiriti",
+      "pos": "glagol",
+      "definition": "Dovesti u stanje mira, smiriti.",
+      "examples": [
+        "Majka ga je umirila nježnom riječju.",
+        "Strasti su se polako umirile."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "utisati",
+      "word": "utišati",
+      "pos": "glagol",
+      "definition": "Učiniti tišim ili natjerati na tišinu.",
+      "examples": [
+        "Utišao je glazbu.",
+        "Utišao je galamu jednom rečenicom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "stisati",
+      "word": "stišati",
+      "pos": "glagol",
+      "definition": "Smanjiti jačinu, smiriti.",
+      "examples": [
+        "Vjetar se stišao pred večer.",
+        "Stišao je glas kad je ušla."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "utaziti",
+      "word": "utažiti",
+      "pos": "glagol",
+      "definition": "Zadovoljiti žeđ, glad ili potrebu.",
+      "examples": [
+        "Utažio je žeđ na izvoru.",
+        "Knjige su utažile njegovu radoznalost."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "sumrak",
+      "word": "sumrak",
+      "pos": "imenica",
+      "definition": "Doba dana neposredno nakon zalaska sunca, kad se spušta tama.",
+      "examples": [
+        "U sumrak su se vratili kući.",
+        "Šetali su obalom do sumraka."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "suton",
+      "word": "suton",
+      "pos": "imenica",
+      "definition": "Večernje doba kad sunce zalazi i počinje tama.",
+      "examples": [
+        "Na sutonu je more bilo zlatno.",
+        "Do sutona su stigli do prvog sela."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "praskozorje",
+      "word": "praskozorje",
+      "pos": "imenica",
+      "definition": "Vrijeme neposredno prije svitanja, kad se tek pojavljuje svjetlost.",
+      "examples": [
+        "U praskozorje su krenuli na put.",
+        "Praskozorje je donijelo hladan i bistar zrak."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zora",
+      "word": "zora",
+      "pos": "imenica",
+      "definition": "Prvo svjetlo dana, doba kad dan svane.",
+      "examples": [
+        "Pjevali su ptice čim je svanula zora.",
+        "Na zoru su već bili na nogama."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "smiraj",
+      "word": "smiraj",
+      "pos": "imenica",
+      "definition": "Vrijeme kad dan prestaje, ili stanje potpunog mira.",
+      "examples": [
+        "U smiraj dana sjedili su na klupi.",
+        "Pronašao je smiraj u tišini planine."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "obronak",
+      "word": "obronak",
+      "pos": "imenica",
+      "definition": "Padina brda ili planine.",
+      "examples": [
+        "Maslinici su se protezali po obroncima.",
+        "Selo je smješteno na obroncima Učke."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zaravan",
+      "word": "zaravan",
+      "pos": "imenica",
+      "definition": "Visoka, ravna površina među planinama ili brdima.",
+      "examples": [
+        "Planinari su stali na zaravni i odmorili se.",
+        "Na zaravni se prostirala beskrajna trava."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "klanac",
+      "word": "klanac",
+      "pos": "imenica",
+      "definition": "Uska, duboka dolina između strmih stijena.",
+      "examples": [
+        "Rijeka je prolazila kroz uski klanac.",
+        "Prešli su klanac prije mraka."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "tjesnac",
+      "word": "tjesnac",
+      "pos": "imenica",
+      "definition": "Uski morski prolaz između dvaju kopna.",
+      "examples": [
+        "Brod je plovio kroz tjesnac.",
+        "Pogled s tjesnaca otkrivao je oba obala."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "uvala",
+      "word": "uvala",
+      "pos": "imenica",
+      "definition": "Zaljev ili zaštićeni zaton na obali.",
+      "examples": [
+        "Usidrili su se u mirnoj uvali.",
+        "Skrivena uvala bila je njihovo omiljeno kupalište."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zalo",
+      "word": "žalo",
+      "pos": "imenica",
+      "definition": "Šljunčana ili kamenita obala uz more.",
+      "examples": [
+        "Hodali su po žalu nakon oluje.",
+        "Valovi su zapljuskivali žalo."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "hridina",
+      "word": "hridina",
+      "pos": "imenica",
+      "definition": "Velika stijena koja strši iz mora ili se uzdiže nad okolinom.",
+      "examples": [
+        "Galebovi su sjedili na hridini.",
+        "Val se razbijao o hridinu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "jaruga",
+      "word": "jaruga",
+      "pos": "imenica",
+      "definition": "Duboko udubljenje u zemlji koje je izdubila voda; usjek.",
+      "examples": [
+        "Potok je izdubio jarugu.",
+        "Stazom uz jarugu spustili su se do doline."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "proplanak",
+      "word": "proplanak",
+      "pos": "imenica",
+      "definition": "Čistina usred šume.",
+      "examples": [
+        "Na proplanku je cvjetalo cvijeće.",
+        "Zastali su na proplanku da se odmore."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "gaj",
+      "word": "gaj",
+      "pos": "imenica",
+      "definition": "Mala, gusta šuma ili skup stabala.",
+      "examples": [
+        "U hladu maslinova gaja sjeli su na ručak.",
+        "Stari hrastov gaj čuva tišinu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "bujica",
+      "word": "bujica",
+      "pos": "imenica",
+      "definition": "Nagli, snažan vodeni tok; ili velika količina čega.",
+      "examples": [
+        "Bujica je odnijela most.",
+        "Pustila je bujicu riječi."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "vrelo",
+      "word": "vrelo",
+      "pos": "imenica",
+      "definition": "Izvor vode koji izbija iz zemlje; ili izvor znanja.",
+      "examples": [
+        "Napili su se vode na vrelu.",
+        "Knjižnica mu je bila vrelo znanja."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zubor",
+      "word": "žubor",
+      "pos": "imenica",
+      "definition": "Tihi, ugodni zvuk tekuće vode.",
+      "examples": [
+        "Slušali su žubor potoka.",
+        "Uz žubor vode zaspao je."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "sapat",
+      "word": "šapat",
+      "pos": "imenica",
+      "definition": "Vrlo tih govor, jedva čujan.",
+      "examples": [
+        "Govorili su šapatom da ne probude dijete.",
+        "Čuo se šapat lišća na vjetru."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "huk",
+      "word": "huk",
+      "pos": "imenica",
+      "definition": "Dubok, snažan zvuk, poput vjetra ili vode.",
+      "examples": [
+        "Huk vjetra čuo se cijelu noć.",
+        "Iz daljine je dopirao huk slapa."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "tutnjava",
+      "word": "tutnjava",
+      "pos": "imenica",
+      "definition": "Jaka, duboka, dugotrajna buka, npr. grmljavine.",
+      "examples": [
+        "Tutnjava je odjeknula nad dolinom.",
+        "Tutnjava vlaka prekinula je tišinu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "sijevanje",
+      "word": "sijevanje",
+      "pos": "imenica",
+      "definition": "Nagle, jake bljeskove svjetlosti u oblacima.",
+      "examples": [
+        "Sijevanje je osvijetlilo cijelo nebo.",
+        "Sijevanje i grmljavina nagovijestili su oluju."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "vihor",
+      "word": "vihor",
+      "pos": "imenica",
+      "definition": "Snažan, vrtložni vjetar; ili silovit tijek događaja.",
+      "examples": [
+        "Vihor je razvalio krovove.",
+        "Ušao je u vihor događaja bez priprema."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zatisje",
+      "word": "zatišje",
+      "pos": "imenica",
+      "definition": "Privremeni mir ili stanka nakon ili prije oluje.",
+      "examples": [
+        "Zatišje je trajalo samo sat vremena.",
+        "Zatišje prije oluje bilo je zlokobno."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "sumaglica",
+      "word": "sumaglica",
+      "pos": "imenica",
+      "definition": "Lagani tanki sloj magle ili izmaglice.",
+      "examples": [
+        "Sumaglica je prekrivala dolinu.",
+        "Kroz sumaglicu su se jedva nazirala brda."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "rosa",
+      "word": "rosa",
+      "pos": "imenica",
+      "definition": "Sitne kapljice vode koje se zorom talože na biljkama.",
+      "examples": [
+        "Rosa je blistala na travi.",
+        "Pod rosom su se sagnule livade."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "inje",
+      "word": "inje",
+      "pos": "imenica",
+      "definition": "Tanak sloj ledenih kristala na površinama.",
+      "examples": [
+        "Inje je prekrilo grane.",
+        "Jutro je bilo bijelo od inja."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "odsjaj",
+      "word": "odsjaj",
+      "pos": "imenica",
+      "definition": "Slab, odbijeni sjaj svjetla.",
+      "examples": [
+        "Odsjaj sunca titrao je na vodi.",
+        "U njegovim očima ostao je odsjaj sjećanja."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "odraz",
+      "word": "odraz",
+      "pos": "imenica",
+      "definition": "Slika koja se vidi u ogledalu ili vodi; ili posljedica.",
+      "examples": [
+        "Vidio je svoj odraz u jezeru.",
+        "Ova odluka odraz je naše situacije."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "odbljesak",
+      "word": "odbljesak",
+      "pos": "imenica",
+      "definition": "Slab sjaj koji se odbija od neke površine.",
+      "examples": [
+        "Odbljesak vatre treperio je na zidu.",
+        "Ostao je samo odbljesak nekadašnje slave."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "polusjena",
+      "word": "polusjena",
+      "pos": "imenica",
+      "definition": "Djelomična tama; mjesto između svjetla i sjene.",
+      "examples": [
+        "Sjedila je u polusjeni.",
+        "U polusjeni su se skrivali stari ormari."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "prozracan",
+      "word": "prozračan",
+      "pos": "pridjev",
+      "definition": "Lagan, proziran i pun zraka; ili propustan za zrak i svjetlost.",
+      "examples": [
+        "Nosila je prozračnu haljinu od lana.",
+        "Prostorija je bila svijetla i prozračna."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "bistar",
+      "word": "bistar",
+      "pos": "pridjev",
+      "definition": "Čist i proziran (o vodi); ili brz u razumijevanju.",
+      "examples": [
+        "Bistra planinska voda pila se bez straha.",
+        "Bistar um brzo je shvatio problem."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zamagljen",
+      "word": "zamagljen",
+      "pos": "pridjev",
+      "definition": "Prekriven maglom ili nejasan.",
+      "examples": [
+        "Zamagljen pogled odavao je umor.",
+        "Brda su bila zamagljena izmaglicom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nejasan",
+      "word": "nejasan",
+      "pos": "pridjev",
+      "definition": "Koji nije jasan, razumljiv ili jasno vidljiv.",
+      "examples": [
+        "Nejasne obrise grada naziralo se kroz maglu.",
+        "Njegove su riječi bile nejasne."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "maglovit",
+      "word": "maglovit",
+      "pos": "pridjev",
+      "definition": "Pun magle; ili neodređen i nejasan.",
+      "examples": [
+        "Maglovito jutro skrivalo je cijelu dolinu.",
+        "Imao je tek maglovitu predodžbu o cilju."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "rjecitost",
+      "word": "rječitost",
+      "pos": "imenica",
+      "definition": "Sposobnost lijepog i uvjerljivog govorenja.",
+      "examples": [
+        "Rječitost ga je dovela do vrha.",
+        "Njegova rječitost očarala je publiku."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "besjeda",
+      "word": "besjeda",
+      "pos": "imenica",
+      "definition": "Svečan, promišljen govor.",
+      "examples": [
+        "Održao je dojmljivu besjedu na otvorenju.",
+        "Besjeda je završila gromoglasnim pljeskom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "govornistvo",
+      "word": "govorništvo",
+      "pos": "imenica",
+      "definition": "Vještina javnog govorenja.",
+      "examples": [
+        "Govorništvo se uči i vježba.",
+        "Njegovo je govorništvo bilo poznato u cijeloj zemlji."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "pripovjedac",
+      "word": "pripovjedač",
+      "pos": "imenica",
+      "definition": "Osoba koja pripovijeda priču.",
+      "examples": [
+        "Stari pripovjedač zadržao je pažnju djece cijelu večer.",
+        "Pripovjedač u romanu ne zna cijelu istinu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "stih",
+      "word": "stih",
+      "pos": "imenica",
+      "definition": "Jedan redak pjesme, ili pjesnički izričaj uopće.",
+      "examples": [
+        "Naučio je napamet svaki stih te pjesme.",
+        "Pjesnik je šaptao stihove pod nosom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "napjev",
+      "word": "napjev",
+      "pos": "imenica",
+      "definition": "Melodija pjesme.",
+      "examples": [
+        "Tihi napjev dopirao je iz kuće.",
+        "Pamtio je napjeve iz djetinjstva."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "sklad",
+      "word": "sklad",
+      "pos": "imenica",
+      "definition": "Skladan odnos dijelova prema cjelini; sloga.",
+      "examples": [
+        "U kući je vladao sklad.",
+        "Sklad boja činio je sliku mirnom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "skladnost",
+      "word": "skladnost",
+      "pos": "imenica",
+      "definition": "Svojstvo onoga što skladno spaja dijelove u cjelinu.",
+      "examples": [
+        "Skladnost građevine ostavlja dojam.",
+        "Divila se skladnosti pokreta."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "razmjer",
+      "word": "razmjer",
+      "pos": "imenica",
+      "definition": "Odnos veličina ili količina među dijelovima.",
+      "examples": [
+        "Razmjeri građevine zadivljuju.",
+        "Nesreća je poprimila golemi razmjer."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "uzor",
+      "word": "uzor",
+      "pos": "imenica",
+      "definition": "Osoba ili predmet koji se oponaša zbog svojih vrlina.",
+      "examples": [
+        "Učitelj mu je bio životni uzor.",
+        "Postavila je uzor za cijeli naraštaj."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "predlozak",
+      "word": "predložak",
+      "pos": "imenica",
+      "definition": "Ono po čemu se nešto izrađuje ili piše.",
+      "examples": [
+        "Film je nastao prema književnom predlošku.",
+        "Slikar je radio prema starom predlošku."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "obicaj",
+      "word": "običaj",
+      "pos": "imenica",
+      "definition": "Uvriježen način ponašanja u zajednici.",
+      "examples": [
+        "Prema običaju, gosti dobivaju kruh i sol.",
+        "Čuvaju stare običaje svojih predaka."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "svakidasnji",
+      "word": "svakidašnji",
+      "pos": "pridjev",
+      "definition": "Koji se događa svaki dan; običan i uobičajen.",
+      "examples": [
+        "Svakidašnji poslovi ispunjavali su mu dane.",
+        "U svakidašnjem životu pronalazio je poeziju."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "osobit",
+      "word": "osobit",
+      "pos": "pridjev",
+      "definition": "Poseban, neobičan; koji se ističe svojom vrstom.",
+      "examples": [
+        "Osobit miris ispunjavao je prostor.",
+        "Imao je osobit dar za jezike."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "izuzetan",
+      "word": "izuzetan",
+      "pos": "pridjev",
+      "definition": "Koji se ističe nad prosjekom; iznimno dobar.",
+      "examples": [
+        "Izuzetan talent nije ostao nezamijećen.",
+        "Izuzetna prilika ne vraća se dvaput."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "iznimka",
+      "word": "iznimka",
+      "pos": "imenica",
+      "definition": "Slučaj koji odstupa od pravila.",
+      "examples": [
+        "Svako pravilo ima iznimku.",
+        "Bila je jedina iznimka u tom društvu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "golem",
+      "word": "golem",
+      "pos": "pridjev",
+      "definition": "Vrlo velik, golemih razmjera.",
+      "examples": [
+        "Golem hrast stajao je pred kućom.",
+        "Ostavio je golem dojam na sve."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ogroman",
+      "word": "ogroman",
+      "pos": "pridjev",
+      "definition": "Izuzetno velik, golem.",
+      "examples": [
+        "Ogromna je razlika između dviju ponuda.",
+        "Pred njima se otvorio ogroman prostor."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "bezgranican",
+      "word": "bezgraničan",
+      "pos": "pridjev",
+      "definition": "Koji nema granica.",
+      "examples": [
+        "Bezgraničan je horizont mora.",
+        "Imao je bezgraničnu vjeru u budućnost."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "neizmjeran",
+      "word": "neizmjeran",
+      "pos": "pridjev",
+      "definition": "Koji se ne može izmjeriti; golem.",
+      "examples": [
+        "Neizmjerna je njegova zahvalnost.",
+        "Neizmjerna tuga ispunila je dom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nepregledan",
+      "word": "nepregledan",
+      "pos": "pridjev",
+      "definition": "Toliko velik da se ne može sagledati.",
+      "examples": [
+        "Nepregledna polja protezala su se do obzora.",
+        "Nepregledna gomila ispunila je trg."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "obilan",
+      "word": "obilan",
+      "pos": "pridjev",
+      "definition": "Koji ima mnogo čega; bogat.",
+      "examples": [
+        "Obilan ručak čekao ih je na stolu.",
+        "Obilne kiše podigle su razinu rijeke."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "oskudan",
+      "word": "oskudan",
+      "pos": "pridjev",
+      "definition": "Koji ima premalo čega; siromašan.",
+      "examples": [
+        "Oskudan obrok jedva ih je nahranio.",
+        "Bili su oskudni na dokazima."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "rijedak",
+      "word": "rijedak",
+      "pos": "pridjev",
+      "definition": "Koji se ne pojavljuje često.",
+      "examples": [
+        "Rijedak je to dar.",
+        "Rijedak cvijet raste samo na ovoj stijeni."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "rijetkost",
+      "word": "rijetkost",
+      "pos": "imenica",
+      "definition": "Ono što se rijetko susreće.",
+      "examples": [
+        "Takva ljubaznost danas je rijetkost.",
+        "Knjiga je bibliofilska rijetkost."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "dragocjen",
+      "word": "dragocjen",
+      "pos": "pridjev",
+      "definition": "Vrlo vrijedan, koji se cijeni.",
+      "examples": [
+        "Dragocjen dar ostavila mu je baka.",
+        "Svaka je minuta dragocjena."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "neprocjenjiv",
+      "word": "neprocjenjiv",
+      "pos": "pridjev",
+      "definition": "Čija se vrijednost ne može izraziti ni procijeniti.",
+      "examples": [
+        "Neprocjenjivo iskustvo stekao je u inozemstvu.",
+        "Njezina je pomoć bila neprocjenjiva."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "bezvrijedan",
+      "word": "bezvrijedan",
+      "pos": "pridjev",
+      "definition": "Koji nema nikakvu vrijednost.",
+      "examples": [
+        "Bezvrijedna obećanja nitko nije slušao.",
+        "Bez povjerenja svaka je riječ bezvrijedna."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "beznacajan",
+      "word": "beznačajan",
+      "pos": "pridjev",
+      "definition": "Koji nema važnosti ni težine.",
+      "examples": [
+        "Beznačajna sitnica pretvorila se u spor.",
+        "Nije ostavio ni beznačajan trag."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nistavan",
+      "word": "ništavan",
+      "pos": "pridjev",
+      "definition": "Koji nije valjan ili nema vrijednosti.",
+      "examples": [
+        "Ugovor je proglašen ništavnim.",
+        "Njegovi su razlozi bili ništavni."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "skroman",
+      "word": "skroman",
+      "pos": "pridjev",
+      "definition": "Koji ne ističe sebe i zadovoljan je malim.",
+      "examples": [
+        "Skroman čovjek živio je u maloj kući.",
+        "Skromna večera bila je ukusna."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zamrsen",
+      "word": "zamršen",
+      "pos": "pridjev",
+      "definition": "Pun spletki, teško razmrsiv.",
+      "examples": [
+        "Zamršena priča zbunila je sve.",
+        "Zamršene niti sudbine ispreplele su ih."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "isprepleten",
+      "word": "isprepleten",
+      "pos": "pridjev",
+      "definition": "Čvrsto povezan, upleten jedan u drugi.",
+      "examples": [
+        "Sudbine su im bile isprepletene.",
+        "Isprepletene grane tvorile su hladovinu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "protkan",
+      "word": "protkan",
+      "pos": "pridjev",
+      "definition": "Pun, prožet nečim kao tkaninom.",
+      "examples": [
+        "Priča je protkana sjetom.",
+        "Krajolik je protkan stazama."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "prozet",
+      "word": "prožet",
+      "pos": "pridjev",
+      "definition": "Potpuno ispunjen nečim.",
+      "examples": [
+        "Prožet strahom, nije mogao spavati.",
+        "Pjesma je prožeta čežnjom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zajedljiv",
+      "word": "zajedljiv",
+      "pos": "pridjev",
+      "definition": "Koji govori ili piše oštro i uvredljivo, s podsmijehom.",
+      "examples": [
+        "Zajedljiva primjedba pogodila ga je u srce.",
+        "Imao je zajedljiv humor."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "rjecit",
+      "word": "rječit",
+      "pos": "pridjev",
+      "definition": "Koji lijepo i uvjerljivo govori; ili koji mnogo govori bez riječi.",
+      "examples": [
+        "Rječit govornik oduševio je publiku.",
+        "Šutnja je bila rječitija od riječi."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "podrugljiv",
+      "word": "podrugljiv",
+      "pos": "pridjev",
+      "definition": "Koji se ruga i podsmjehuje.",
+      "examples": [
+        "Podrugljiv osmijeh vrijeđao je sve.",
+        "Podrugljivo je odgovorio na pitanje."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "duhovit",
+      "word": "duhovit",
+      "pos": "pridjev",
+      "definition": "Koji ima smisla za šalu i dosjetku.",
+      "examples": [
+        "Duhovit govornik zabavljao je goste.",
+        "Duhovita je opaska razbila tišinu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ironican",
+      "word": "ironičan",
+      "pos": "pridjev",
+      "definition": "Koji govori suprotno od onog što misli, često podrugljivo.",
+      "examples": [
+        "Ironičan ton odao je što stvarno misli.",
+        "Ironično je da je baš on zakasnio."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "kolebljiv",
+      "word": "kolebljiv",
+      "pos": "pridjev",
+      "definition": "Koji često mijenja mišljenje; neodlučan.",
+      "examples": [
+        "Kolebljiv u odlukama, dugo je razmišljao.",
+        "Kolebljivost ga je koštala prilike."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "oklijevati",
+      "word": "oklijevati",
+      "pos": "glagol",
+      "definition": "Zastajati prije odluke ili radnje, ne usuđujući se.",
+      "examples": [
+        "Oklijevao je prije nego što je pokucao.",
+        "Ne oklijevaj kad je pravi trenutak."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ustrucavati",
+      "word": "ustručavati",
+      "pos": "glagol",
+      "definition": "Suzdržavati se od nečega iz stida ili obzira.",
+      "examples": [
+        "Ustručavao se tražiti pomoć.",
+        "Nemoj se ustručavati pitati."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "razmetljiv",
+      "word": "razmetljiv",
+      "pos": "pridjev",
+      "definition": "Koji se hvali i pokazuje svoje bogatstvo.",
+      "examples": [
+        "Razmetljivi susjed svima je pokazivao novi automobil.",
+        "Razmetljivost mu nije donijela poštovanje."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "hvalisav",
+      "word": "hvalisav",
+      "pos": "pridjev",
+      "definition": "Koji se često i pretjerano hvali.",
+      "examples": [
+        "Hvalisavac je pričao o svojim podvizima.",
+        "Hvalisava priča nikoga nije uvjerila."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ogorcen",
+      "word": "ogorčen",
+      "pos": "pridjev",
+      "definition": "Koji je jako ljut i povrijeđen.",
+      "examples": [
+        "Ogorčeni narod izašao je na ulice.",
+        "Ogorčen nepravdom, napustio je skup."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zilav",
+      "word": "žilav",
+      "pos": "pridjev",
+      "definition": "Koji je otporan, izdržljiv i teško se slomi.",
+      "examples": [
+        "Žilav kao stari hrast, preživio je sve zime.",
+        "Žilava volja nosila ga je kroz bolest."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "izdrzljiv",
+      "word": "izdržljiv",
+      "pos": "pridjev",
+      "definition": "Koji dugo podnosi napor.",
+      "examples": [
+        "Izdržljiv trkač pretrčao je cijeli maraton.",
+        "Izdržljiv materijal ne puca pod pritiskom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "slabasan",
+      "word": "slabašan",
+      "pos": "pridjev",
+      "definition": "Pomalo slab, krhka zdravlja.",
+      "examples": [
+        "Slabašno dijete trebalo je njegu.",
+        "Slabašan glas jedva se čuo."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nemocan",
+      "word": "nemoćan",
+      "pos": "pridjev",
+      "definition": "Koji nema snage ili mogućnosti da nešto učini.",
+      "examples": [
+        "Nemoćan pred bolešću, samo je čekao.",
+        "Osjećala se nemoćno."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nejak",
+      "word": "nejak",
+      "pos": "pridjev",
+      "definition": "Slabih mišića, bez snage.",
+      "examples": [
+        "Nejak dječak jedva je podigao teret.",
+        "Nejaka ruka drhtala je na štapu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ponajprije",
+      "word": "ponajprije",
+      "pos": "prilog",
+      "definition": "Ponajviše, prvenstveno.",
+      "examples": [
+        "Ponajprije treba pročitati upute.",
+        "Dolazimo ponajprije zbog tišine."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "dapace",
+      "word": "dapače",
+      "pos": "prilog",
+      "definition": "Čak štoviše; još više od toga.",
+      "examples": [
+        "Nije ljut, dapače, vrlo je zadovoljan.",
+        "Dapače, to je jedino rješenje."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zanos",
+      "word": "zanos",
+      "pos": "imenica",
+      "definition": "Snažno duševno uzbuđenje, oduševljenje koje ponese čovjeka.",
+      "examples": [
+        "S zanosom se bacio na novi posao.",
+        "Mladenački zanos nosio ga je kroz sve prepreke."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zanosan",
+      "word": "zanosan",
+      "pos": "pridjev",
+      "definition": "Koji izaziva zanos ili je pun zanosa; veličanstven, oduševljavajući.",
+      "examples": [
+        "Zanosan govor oduševio je mlade.",
+        "Zanosna melodija ispunila je dvoranu."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nadahnuce",
+      "word": "nadahnuće",
+      "pos": "imenica",
+      "definition": "Unutarnji poticaj koji vodi stvaralaštvu.",
+      "examples": [
+        "Pjesnik je nadahnuće pronašao u moru.",
+        "Čekao je nadahnuće tjednima."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "nadahnut",
+      "word": "nadahnut",
+      "pos": "pridjev",
+      "definition": "Ispunjen nadahnućem i stvaralačkom snagom.",
+      "examples": [
+        "Nadahnut pejzažem, naslikao je cijeli niz slika.",
+        "Nadahnuta izvedba ostavila je publiku bez daha."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "polet",
+      "word": "polet",
+      "pos": "imenica",
+      "definition": "Snažan unutarnji zamah, žar i energija.",
+      "examples": [
+        "S poletom je prionuo poslu.",
+        "Mladenački polet nije se mogao zaustaviti."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zar",
+      "word": "žar",
+      "pos": "imenica",
+      "definition": "Veliki zanos i energija s kojom se nešto radi.",
+      "examples": [
+        "S žarom je branio svoje mišljenje.",
+        "U njegovu glasu bilo je žara."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "ushicenje",
+      "word": "ushićenje",
+      "pos": "imenica",
+      "definition": "Stanje velikog oduševljenja i radosti.",
+      "examples": [
+        "Ushićenje ga je ponijelo cijelo poslijepodne.",
+        "Djeca su vrištala od ushićenja."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zanesenjak",
+      "word": "zanesenjak",
+      "pos": "imenica",
+      "definition": "Osoba koja se strastveno posvećuje nekoj ideji ili cilju.",
+      "examples": [
+        "Zanesenjaci su pokrenuli čitav pokret.",
+        "Svi su ga smatrali bezazlenim zanesenjakom."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "sanjar",
+      "word": "sanjar",
+      "pos": "imenica",
+      "definition": "Osoba koja često maštom bježi u svijet snova.",
+      "examples": [
+        "Sanjar je gledao oblake umjesto rezultata.",
+        "Stari sanjar vjerovao je u nemoguće."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "umijece",
+      "word": "umijeće",
+      "pos": "imenica",
+      "definition": "Vještina stečena dugotrajnim radom i iskustvom.",
+      "examples": [
+        "Umijeće kuhanja prenosi se s koljena na koljeno.",
+        "Savladao je umijeće slušanja."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "hitar",
+      "word": "hitar",
+      "pos": "pridjev",
+      "definition": "Koji se brzo kreće ili brzo misli; brz i okretan.",
+      "examples": [
+        "Hitar korak odavao je njegovu žurbu.",
+        "Hitar odgovor iznenadio je sve."
+      ],
+      "tags": [],
+      "verified": false
+    },
+    {
+      "id": "zaljubljenik",
+      "word": "zaljubljenik",
+      "pos": "imenica",
+      "definition": "Osoba koja strastveno voli neko područje, npr. glazbu ili knjige.",
+      "examples": [
+        "Bio je zaljubljenik u stare knjige.",
+        "Zaljubljenici u more okupili su se na obali."
+      ],
+      "tags": [],
+      "verified": false
     }
   ],
   "schedule": {
