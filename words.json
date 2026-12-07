@@ -1,0 +1,361 @@
+{
+  "version": 1,
+  "launchDate": "2026-12-06",
+  "words": [
+    {
+      "id": "neuhvatljivost",
+      "word": "neuhvatljivost",
+      "pos": "imenica",
+      "definition": "Svojstvo onoga što se teško može odrediti, shvatiti ili zadržati; skliska, nedokučiva narav nečega.",
+      "examples": [
+        "Neuhvatljivost sreće tema je kojom su se bavili filozofi svih epoha.",
+        "Upravo neuhvatljivost značenja čini pjesništvo toliko privlačnim."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "efemeran",
+      "word": "efemeran",
+      "pos": "pridjev",
+      "definition": "Koji traje vrlo kratko; prolazan, trenutačan.",
+      "examples": [
+        "Ljepota trešnjina cvata efemerna je, ali upravo zato tako dojmljiva.",
+        "Slava s društvenih mreža obično je efemerna i rijetko preživi godinu dana."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "pronicljiv",
+      "word": "pronicljiv",
+      "pos": "pridjev",
+      "definition": "Koji brzo i duboko uočava bit stvari; oštrouman i dosjetljiv.",
+      "examples": [
+        "Pronicljiv novinar odmah je primijetio nesklad u službenom priopćenju.",
+        "Njezina pronicljiva primjedba otvorila je potpuno novu perspektivu rasprave."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "blagoglagoljiv",
+      "word": "blagoglagoljiv",
+      "pos": "pridjev",
+      "definition": "Koji govori lijepo, ugodno i dugo; rječit, razgovorljiv.",
+      "examples": [
+        "Blagoglagoljivi vodič svaku je kamenu ploču pretvorio u pripovijest.",
+        "Bio je tako blagoglagoljiv da smo zaboravili na vrijeme."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "samozatajan",
+      "word": "samozatajan",
+      "pos": "pridjev",
+      "definition": "Koji se ne ističe i ne traži pozornost; skroman, povučen u odnosu na vlastite zasluge.",
+      "examples": [
+        "Samozatajan znanstvenik nikad nije spominjao nagrade koje je dobio.",
+        "Najbolji suradnici često su samozatajni i rade bez fanfara."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "ushit",
+      "word": "ushit",
+      "pos": "imenica",
+      "definition": "Snažno, uzvišeno oduševljenje koje čovjeka potpuno obuzme.",
+      "examples": [
+        "S ushitom je promatrala kako sunce izlazi iznad Velebita.",
+        "Publika je koncert završila u općem ushitu."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "lakoumnost",
+      "word": "lakoumnost",
+      "pos": "imenica",
+      "definition": "Nepromišljenost i neozbiljnost u razmišljanju ili ponašanju.",
+      "examples": [
+        "Njegova lakoumnost skupo ga je koštala u poslovnim pregovorima.",
+        "Mladenačku lakoumnost zamijenila je s godinama razboritost."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "razborit",
+      "word": "razborit",
+      "pos": "pridjev",
+      "definition": "Koji razumno prosuđuje i odlučuje; oprezan i mudar.",
+      "examples": [
+        "Razborit čovjek prvo sasluša, a tek onda odgovara.",
+        "Razborita odluka bila je pričekati i ne žuriti s ulaganjem."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "nepokolebljiv",
+      "word": "nepokolebljiv",
+      "pos": "pridjev",
+      "definition": "Koji se ne da pokolebati; čvrst u uvjerenju ili odluci.",
+      "examples": [
+        "Ostala je nepokolebljiva u svojoj odluci unatoč pritiscima.",
+        "Nepokolebljiva vjera u cilj vodila ih je kroz najteže dane."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "zamamljiv",
+      "word": "zamamljiv",
+      "pos": "pridjev",
+      "definition": "Koji privlači i mami; primamljiv, zavodljiv.",
+      "examples": [
+        "Zamamljiv miris svježeg kruha izvlačio je prolaznike iz ulice.",
+        "Ponuda je zvučala zamamljivo, ali ugovor je skrivao brojne zamke."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "tmuran",
+      "word": "tmuran",
+      "pos": "pridjev",
+      "definition": "Koji je sumoran, namrgođen i bez vedrine.",
+      "examples": [
+        "Tmurno jesensko jutro ulijevalo je želju za toplim čajem.",
+        "Vratio se tmuran i šutljiv, a nitko nije smio pitati zašto."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "ganutljiv",
+      "word": "ganutljiv",
+      "pos": "pridjev",
+      "definition": "Koji izaziva ganuće; dirljiv.",
+      "examples": [
+        "Ganutljiv govor ostavio je mnoge u suzama.",
+        "Film završava ganutljivom scenom ponovnog susreta."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "dokolica",
+      "word": "dokolica",
+      "pos": "imenica",
+      "definition": "Slobodno vrijeme bez obveza i posla; ugodno besposlenje.",
+      "examples": [
+        "U ljetnoj dokolici čitala je jednu knjigu za drugom.",
+        "Pravu dokolicu danas je teško naći u užurbanom svijetu."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "jedak",
+      "word": "jedak",
+      "pos": "pridjev",
+      "definition": "Koji je oštar i zajedljiv; koji peče ili ranjava, doslovno i u prenesenom smislu.",
+      "examples": [
+        "Njegova jetka primjedba utišala je cijelu dvoranu.",
+        "Kritičar je napisao jedak osvrt na predstavu."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "prispodoba",
+      "word": "prispodoba",
+      "pos": "imenica",
+      "definition": "Usporedba ili slikovit prikaz kojim se nešto objašnjava preko drugoga; alegorija.",
+      "examples": [
+        "Priča o sijaču često se tumači kao prispodoba o strpljenju.",
+        "Autor se služi prispodobama kako bi složenu misao učinio razumljivom."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "uzvisen",
+      "word": "uzvišen",
+      "pos": "pridjev",
+      "definition": "Koji se izdiže iznad običnoga svojom plemenitošću, veličinom ili dostojanstvom.",
+      "examples": [
+        "Uzvišena glazba ispunila je prostor tišinom i strahopoštovanjem.",
+        "Težio je uzvišenim ciljevima, ne mareći za laku zaradu."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "opcinjen",
+      "word": "opčinjen",
+      "pos": "pridjev",
+      "definition": "Koji je potpuno očaran i zaokupljen nečim, kao da je pod čarolijom.",
+      "examples": [
+        "Djeca su opčinjeno slušala priču o morskim čudovištima.",
+        "Bio je opčinjen njezinim glasom."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "zloslutan",
+      "word": "zloslutan",
+      "pos": "pridjev",
+      "definition": "Koji naviješta nešto loše; zlokoban.",
+      "examples": [
+        "Nad gradom su se skupili zloslutni oblaci.",
+        "Zloslutna tišina prethodila je oluji."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "sanjarenje",
+      "word": "sanjarenje",
+      "pos": "imenica",
+      "definition": "Predavanje mislima i maštanju, pogotovo o onome što se želi ili priželjkuje.",
+      "examples": [
+        "Dugim sanjarenjem kraj prozora pobjegla je od školskih obveza.",
+        "Bez sanjarenja nema ni stvaralaštva."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "prolaznost",
+      "word": "prolaznost",
+      "pos": "imenica",
+      "definition": "Svojstvo onoga što ne traje i što nestaje s vremenom.",
+      "examples": [
+        "Stari fotografski albumi podsjećaju na prolaznost svakog trenutka.",
+        "Pjesnik je u prolaznosti pronašao izvor ljepote."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "tankocutan",
+      "word": "tankoćutan",
+      "pos": "pridjev",
+      "definition": "Koji ima razvijen osjećaj za sitne nijanse tuđih osjećaja; delikatan, obziran.",
+      "examples": [
+        "Tankoćutan učitelj odmah je osjetio da se učeniku nešto događa.",
+        "Za takav je razgovor potrebna tankoćutna riječ."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "mudrovati",
+      "word": "mudrovati",
+      "pos": "glagol",
+      "definition": "Razmišljati i govoriti poučno, često nametljivo i bez stvarne koristi.",
+      "examples": [
+        "Umjesto da pomogne, cijelu je večer mudrovao o životu.",
+        "Dosta je mudrovanja, vrijeme je za djelo."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "cezniti",
+      "word": "čeznuti",
+      "pos": "glagol",
+      "definition": "Snažno i s tugom željeti nešto ili nekoga čega nema u blizini.",
+      "examples": [
+        "Iseljenik je dugo čeznuo za mirisom domaćeg kruha.",
+        "Čeznula je za morem tijekom cijele zime."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "zagonetan",
+      "word": "zagonetan",
+      "pos": "pridjev",
+      "definition": "Koji je pun tajne i teško shvatljiv; neobjašnjiv, tajanstven.",
+      "examples": [
+        "Zagonetan osmijeh na slici godinama zaokuplja povjesničare umjetnosti.",
+        "Njegov odlazak ostao je zagonetan svima koji su ga poznavali."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "nesmiljen",
+      "word": "nesmiljen",
+      "pos": "pridjev",
+      "definition": "Koji je bez milosti, bez popuštanja; neumoljiv, okrutan.",
+      "examples": [
+        "Nesmiljen vjetar nosio je sve pred sobom.",
+        "Bio je nesmiljen prema sebi i nikad nije priznavao umor."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "krhkost",
+      "word": "krhkost",
+      "pos": "imenica",
+      "definition": "Svojstvo onoga što se lako lomi ili ošteti; nježnost i ranjivost.",
+      "examples": [
+        "Krhkost stakla sprječavala ga je da vazu premjesti.",
+        "Pandemija je pokazala krhkost globalnih opskrbnih lanaca."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "slikovit",
+      "word": "slikovit",
+      "pos": "pridjev",
+      "definition": "Koji živo dočarava sliku; vizualno privlačan ili plastičan u izrazu.",
+      "examples": [
+        "Slikovit opis dalmatinskog sela čitatelju je dočarao miris smilja.",
+        "Imala je slikovit govor i bogat rječnik."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "ravnodusnost",
+      "word": "ravnodušnost",
+      "pos": "imenica",
+      "definition": "Stanje u kojem čovjek ne pokazuje zanimanje ni osjećaje prema onome što se događa oko njega.",
+      "examples": [
+        "Ravnodušnost okoline zaboljela ga je više od kritike.",
+        "Najopasnije je upravo ravnodušnost prema tuđoj nevolji."
+      ],
+      "verified": false,
+      "tags": []
+    },
+    {
+      "id": "zajednistvo",
+      "word": "zajedništvo",
+      "pos": "imenica",
+      "definition": "Stanje u kojem ljudi žive i djeluju složno, povezani zajedničkim vrijednostima i osjećajem pripadnosti.",
+      "examples": [
+        "Božić je za mnoge blagdan zajedništva, kada se cijela obitelj okupi oko istog stola.",
+        "Pravo zajedništvo mjeri se spremnošću da se podijeli i ono najmanje."
+      ],
+      "tags": [
+        "blagdan",
+        "obitelj"
+      ],
+      "verified": false,
+      "pool": false
+    }
+  ],
+  "schedule": {
+    "2026-12-25": "zajednistvo"
+  }
+}
