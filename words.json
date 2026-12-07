@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "launchDate": "2026-12-06",
   "words": [
     {
@@ -18,7 +18,7 @@
       "id": "efemeran",
       "word": "efemeran",
       "pos": "pridjev",
-      "definition": "TEST Koji traje vrlo kratko; prolazan, trenutačan.",
+      "definition": "Koji traje vrlo kratko; prolazan, trenutačan.",
       "examples": [
         "Ljepota trešnjina cvata efemerna je, ali upravo zato tako dojmljiva.",
         "Slava s društvenih mreža obično je efemerna i rijetko preživi godinu dana."
